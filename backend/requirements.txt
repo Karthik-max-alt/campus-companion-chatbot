@@ -1,0 +1,23 @@
+# requirements.txt - CORRECTED
+
+fastapi
+uvicorn
+langchain
+langchain-google-genai
+langchain-community
+langchain_ollama
+sentence-transformers
+faiss-cpu
+chromadb
+deep-translator
+streamlit
+python-dotenv
+
+# For document loading
+pypdf
+docx2txt
+
+# For Hugging Face translation models
+transformers
+sentencepiece
+torch

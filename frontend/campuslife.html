@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Life - Stellarford University</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        /* Main Content General Styling */
+        body {
+            font-family: 'Arial', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .main-content {
+            padding: 2rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Hero Section */
+        .campus-hero {
+            text-align: center;
+            padding: 4rem 2rem;
+            background: linear-gradient(rgba(0, 51, 102, 0.8), rgba(0, 51, 102, 0.8)), url('https://plus.unsplash.com/premium_photo-1661771191595-658a5c9f5287?q=80&w=2940&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            color: #fff;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+        }
+
+        .campus-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 0.75rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .campus-hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Key Areas Section - Flexbox Layout */
+        .key-areas {
+            margin-bottom: 3rem;
+        }
+
+        .key-areas h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #003366;
+            margin-bottom: 2rem;
+        }
+
+        .key-area-grid {
+            display: flex;
+            justify-content: space-around;
+            
+            gap: 2rem;
+        }
+
+        .key-area-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+            flex-basis: calc(33.333% - 2rem);
+            min-width: 280px;
+        }
+        
+        @media (max-width: 900px) {
+            .key-area-card {
+                flex-basis: calc(50% - 2rem);
+            }
+        }
+        
+        @media (max-width: 600px) {
+            .key-area-card {
+                flex-basis: 100%;
+            }
+        }
+
+        .key-area-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .key-area-card i {
+            font-size: 3rem;
+            color: #007bff;
+            margin-bottom: 1rem;
+        }
+
+        .key-area-card h3 {
+            color: #004080;
+            margin-bottom: 0.75rem;
+            font-size: 1.7rem;
+        }
+
+        /* Sections Grid - Using CSS Grid */
+        .sections-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+        }
+        
+        @media (max-width: 800px) {
+            .sections-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .section-card {
+            background-color: #f1f8ff;
+            border-radius: 12px;
+            padding: 2.5rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        
+        .section-card h3 {
+            color: #003366;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-card p {
+            color: #555;
+            margin-bottom: 1rem;
+        }
+
+        .section-card ul {
+            list-style-type: none;
+            padding: 0;
+            margin-top: 1.5rem;
+        }
+
+        .section-card ul li {
+            background-color: #e9ecef;
+            padding: 0.75rem;
+            margin-bottom: 0.5rem;
+            border-left: 4px solid #007bff;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+
+        .section-card a {
+            color: #007bff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .section-card a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-circle">SU</span>
+            Stellarford University
+        </div>
+        <nav class="nav-links">
+            <a href="/" class="nav-item">Home</a>
+            <a href="/academics.html" class="nav-item">Academics</a>
+            <a href="/admissions.html" class="nav-item">Admissions</a>
+            <a href="/campuslife.html" class="nav-item">Campus Life</a>
+            <a href="/aboutus.html" class="nav-item">About</a>
+            <a href="contactus.html" class="nav-item">Contact Us</a>
+        </nav>
+        <div class="nav-icons">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-bell"></i>
+            <a href="#" class="login-btn" id="login-toggle">Login</a>
+            <a href="#" class="signup-btn">Sign Up</a>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="campus-hero">
+            <h1>Experience Stellarford Life</h1>
+            <p>Beyond the classroom, Stellarford offers a vibrant community and a wide range of opportunities for personal growth, social engagement, and unforgettable experiences.</p>
+        </section>
+
+        <section class="key-areas">
+            <h2>Key Areas of Campus Life</h2>
+            <div class="key-area-grid">
+                <div class="key-area-card">
+                    <i class="fa-solid fa-house-chimney"></i>
+                    <h3>Housing & Dining</h3>
+                    <p>Find your home away from home with our diverse housing options and healthy, convenient dining plans.</p>
+                </div>
+                <div class="key-area-card">
+                    <i class="fa-solid fa-futbol"></i>
+                    <h3>Clubs & Athletics</h3>
+                    <p>Join one of our 200+ student organizations or cheer on the Stellarford Spartans in one of our many sports teams.</p>
+                </div>
+                <div class="key-area-card">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <h3>Events & Traditions</h3>
+                    <p>From welcome week to graduation, our campus is always buzzing with concerts, festivals, and cherished university traditions.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="sections-grid">
+            <div class="section-card">
+                <h3>Student Organizations</h3>
+                <p>Engage with a community of like-minded students. Our clubs range from academic societies to special interest groups.</p>
+                <ul>
+                    <li>Computer Science Club</li>
+                    <li>Stellarford Debate Society</li>
+                    <li>Future Business Leaders</li>
+                    <li>Community Service Guild</li>
+                </ul>
+                <a href="#">Explore All Clubs <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="section-card">
+                <h3>Health & Wellness</h3>
+                <p>Your well-being is our top priority. We offer comprehensive services to support your physical and mental health.</p>
+                <ul>
+                    <li>Campus Health Services</li>
+                    <li>Counseling Center</li>
+                    <li>Recreation & Fitness Center</li>
+                    <li>Mindfulness Workshops</li>
+                </ul>
+                <a href="#">Learn About Wellness <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="section-card">
+                <h3>Campus Safety</h3>
+                <p>We are dedicated to providing a safe and secure environment for everyone on campus.</p>
+                <p>Learn more about our initiatives and resources to ensure a safe community.</p>
+                <a href="#">View Safety Resources <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="section-card">
+                <h3>Living & Learning</h3>
+                <p>Our residential life program is designed to create a supportive and inclusive living environment that enhances your academic journey.</p>
+                <ul>
+                    <li>Residential Advisors</li>
+                    <li>Learning Communities</li>
+                    <li>On-Campus Housing Options</li>
+                </ul>
+                <a href="#">Discover Residence Halls <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header" id="sidebar-header">
+            <div class="sidebar-title" id="sidebar-title">Student Login</div>
+            <i class="fa-solid fa-xmark close-btn"></i>
+        </div>
+        <div id="sidebar-content" class="sidebar-content"></div>
+    </aside>
+    <div class="chatbot-container">
+        <button id="chatbot-button" class="floating-chatbot-btn">
+            <i class="fa-solid fa-comment-dots"></i>
+        </button>
+        <div id="chatbot-window" class="chatbot-window">
+            <iframe src="http://localhost:8501"></iframe>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

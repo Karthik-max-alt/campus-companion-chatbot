@@ -1,0 +1,1397 @@
+2025-09-18 10:56:44,005 - INFO - Session 2aa30d94-b715-42d3-ad18-059373032f9a - Lang 'hi-en' - Query: 'Shulk bhugtan ki antim tithi kya hai? '
+2025-09-18 10:56:45,199 - INFO - Session 2aa30d94-b715-42d3-ad18-059373032f9a - Translated Query (en) from 'hi': 'Shulk bhugtan ki antim tithi kya hai?'
+2025-09-18 10:56:48,873 - INFO - Session 2aa30d94-b715-42d3-ad18-059373032f9a - RAG Response (en): 'I can only answer questions based on the provided college information. Please ask a student-related question.'
+2025-09-18 10:58:50,811 - INFO - Session f214ec71-c4b8-4c2c-9642-76e52f0448d5 - Lang 'en' - Query: 'hello'
+2025-09-18 10:58:50,811 - INFO - Session f214ec71-c4b8-4c2c-9642-76e52f0448d5 - Translated Query (en) from 'en': 'hello'
+2025-09-18 10:58:51,659 - INFO - Session f214ec71-c4b8-4c2c-9642-76e52f0448d5 - RAG Response (en): 'I can only answer questions based on the provided college information. Please ask a student-related question.'
+2025-09-18 10:58:51,666 - INFO - Session f214ec71-c4b8-4c2c-9642-76e52f0448d5 - Final Response (en): 'I can only answer questions based on the provided college information. Please ask a student-related question.'
+2025-09-18 10:59:22,305 - INFO - Session f214ec71-c4b8-4c2c-9642-76e52f0448d5 - Lang 'en' - Query: 'What is the deadline for fee payment? '
+2025-09-18 10:59:22,305 - INFO - Session f214ec71-c4b8-4c2c-9642-76e52f0448d5 - Translated Query (en) from 'en': 'What is the deadline for fee payment?'
+2025-09-18 10:59:24,400 - INFO - Session f214ec71-c4b8-4c2c-9642-76e52f0448d5 - RAG Response (en): 'The semester fees must be paid within the first 15 days of the semester starting.  Late payments will incur a fine.'
+2025-09-18 10:59:24,400 - INFO - Session f214ec71-c4b8-4c2c-9642-76e52f0448d5 - Final Response (en): 'The semester fees must be paid within the first 15 days of the semester starting.  Late payments will incur a fine.'
+2025-09-18 10:59:59,271 - INFO - Session f214ec71-c4b8-4c2c-9642-76e52f0448d5 - Lang 'hi-en' - Query: ' Shulk bhugtan ki antim tithi kya hai?'
+2025-09-18 11:00:00,030 - INFO - Session f214ec71-c4b8-4c2c-9642-76e52f0448d5 - Translated Query (en) from 'hi': 'Shulk bhugtan ki antim tithi kya hai?'
+2025-09-18 11:00:02,854 - INFO - Session f214ec71-c4b8-4c2c-9642-76e52f0448d5 - RAG Response (en): '\u0938\u0947\u092e\u0947\u0938\u094d\u091f\u0930 \u0915\u0940 \u092b\u0940\u0938 \u0938\u0947\u092e\u0947\u0938\u094d\u091f\u0930 \u0936\u0941\u0930\u0942 \u0939\u094b\u0928\u0947 \u0915\u0947 \u092a\u0939\u0932\u0947 15 \u0926\u093f\u0928\u094b\u0902 \u0915\u0947 \u092d\u0940\u0924\u0930 \u092d\u0930\u0928\u0940 \u091c\u0930\u0942\u0930\u0940 \u0939\u0948\u0964 \u0926\u0947\u0930 \u0938\u0947 \u092d\u0930\u0928\u0947 \u092a\u0930 \u091c\u0941\u0930\u094d\u092e\u093e\u0928\u093e \u0932\u0917\u0947\u0917\u093e\u0964'
+2025-09-18 11:00:58,971 - INFO - Session 9dd6ccaf-8fe9-4f67-b1d0-1a28f9f459cb - Lang 'hi-en' - Query: 'Shulk bhugtan ki antim tithi kya hai? '
+2025-09-18 11:00:59,977 - INFO - Session 9dd6ccaf-8fe9-4f67-b1d0-1a28f9f459cb - Translated Query (en) from 'hi': 'Shulk bhugtan ki antim tithi kya hai?'
+2025-09-18 11:01:02,028 - INFO - Session 9dd6ccaf-8fe9-4f67-b1d0-1a28f9f459cb - RAG Response (en): 'I can only answer questions based on the provided college information. Please ask a student-related question.'
+2025-09-18 11:01:31,806 - INFO - Session 6b69d251-c785-4ff0-a0e2-d0d948b4d961 - Lang 'hi-en' - Query: 'AIzaSyDar2l2068JANwKjXkB2vlkFUfAFeb2ZPU'
+2025-09-18 11:01:32,866 - INFO - Session 6b69d251-c785-4ff0-a0e2-d0d948b4d961 - Translated Query (en) from 'hi': 'Aizasydar2L2068Janwkjxkb2vlkfufafeb2zpu'
+2025-09-18 11:01:33,711 - INFO - Session 6b69d251-c785-4ff0-a0e2-d0d948b4d961 - RAG Response (en): 'I can only answer questions based on the provided college information. Please ask a student-related question.'
+2025-09-18 11:02:51,872 - INFO - Session c59e9eca-65fc-4315-b4a1-98ce17f5e66f - Lang 'hi-en' - Query: 'Shulk bhugtan ki antim tithi kya hai?'
+2025-09-18 11:02:53,319 - INFO - Session c59e9eca-65fc-4315-b4a1-98ce17f5e66f - Translated Query (en) from 'hi': 'Shulk bhugtan ki antim tithi kya hai?'
+2025-09-18 11:02:54,229 - INFO - Session c59e9eca-65fc-4315-b4a1-98ce17f5e66f - RAG Response (en): 'I can only answer questions based on the provided college information. Please ask a student-related question.'
+2025-09-18 11:06:30,353 - INFO - Session e9634c74-d10f-4266-96bf-cffdd0465dde - Lang 'hi-en' - Query: 'Shulk bhugtan ki antim tithi kya hai?'
+2025-09-18 11:06:31,073 - INFO - Session e9634c74-d10f-4266-96bf-cffdd0465dde - Translated Query (en) from 'hi': 'Shulk bhugtan ki antim tithi kya hai?'
+2025-09-18 11:06:33,051 - INFO - Session e9634c74-d10f-4266-96bf-cffdd0465dde - RAG Response (en): 'I can only answer questions based on the provided college information. Please ask a student-related question.'
+2025-09-18 11:09:58,043 - INFO - Session d1bad14c-f6e7-4849-91bd-fc8c6d24079a - Lang 'en' - Query: 'Shulk bhugtan ki antim tithi kya hai?'
+2025-09-18 11:09:58,044 - INFO - Session d1bad14c-f6e7-4849-91bd-fc8c6d24079a - Translated Query (en) from 'en': 'Shulk bhugtan ki antim tithi kya hai?'
+2025-09-18 11:10:03,785 - INFO - Session d1bad14c-f6e7-4849-91bd-fc8c6d24079a - Lang 'hi-en' - Query: 'Shulk bhugtan ki antim tithi kya hai?'
+2025-09-18 11:10:04,381 - INFO - Session d1bad14c-f6e7-4849-91bd-fc8c6d24079a - Translated Query (en) from 'hi': 'Shulk bhugtan ki antim tithi kya hai?'
+2025-09-18 11:12:35,855 - INFO - Session 836bcf19-ba4d-4cbd-9f47-7eeb0963c23b - Lang 'hi-en' - Query: 'Main koi course kaise jod ya hata sakta hoon? '
+2025-09-18 11:12:37,442 - INFO - Session 836bcf19-ba4d-4cbd-9f47-7eeb0963c23b - Translated Query (en) from 'hi': 'Main Koi Course Kaise Jod Ya Hata Sakta Hoon?'
+2025-09-18 11:14:22,781 - INFO - Session 836bcf19-ba4d-4cbd-9f47-7eeb0963c23b - Lang 'hi-en' - Query: ' Main koi course kaise jod ya hata sakta hoon?'
+2025-09-18 11:14:24,807 - INFO - Session 836bcf19-ba4d-4cbd-9f47-7eeb0963c23b - Translated Query (en) from 'hi': 'Main Koi Course Kaise Jod Ya Hata Sakta Hoon?'
+2025-09-18 11:17:26,972 - INFO - Session 836bcf19-ba4d-4cbd-9f47-7eeb0963c23b - Lang 'hi-en' - Query: '# main.py (Definitive version, fixes ValueError and KeyError)
+
+import os
+import logging
+from fastapi import FastAPI, Request, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
+from dotenv import load_dotenv
+from llm_setup import get_llm
+from memory import get_vector_store
+from translation import translate_text
+from ingest import load_and_split_pdf
+from langchain.chains import ConversationalRetrievalChain
+from langchain.memory import ConversationBufferWindowMemory
+from langchain_community.embeddings import SentenceTransformerEmbeddings
+from langchain.prompts import PromptTemplate
+from uuid import uuid4
+
+# --- LOGGING FIX: Simplified basic configuration ---
+# This format is safe and won't conflict with libraries during startup.
+logging.basicConfig(level=logging.INFO, filename='chatbot_interactions.log', filemode='a',
+                    format='%(asctime)s - %(levelname)s - %(message)s')
+logger = logging.getLogger(__name__)
+
+load_dotenv()
+app = FastAPI()
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"], allow_credentials=True, allow_methods=["*"], allow_headers=["*"],
+)
+
+# Manages a separate memory object for each user session
+session_memories = {}
+vector_store = None # Loaded at startup
+
+LISH_LANG_MAP = {
+    "hi-en": "Hinglish", "bn-en": "Banglish", "te-en": "Teluglish",
+    "or-en": "Odilish", "mwr-en": "Marwarlish", "as-en": "Assamlish",
+}
+LANGUAGE_DETAILS = {
+    "or-en": {"name": "Odia", "native_chars": "\u0b05, \u0b06, \u0b07, \u0b08", "example": "Kemiti achha?"},
+    "hi-en": {"name": "Hindi", "native_chars": "\u0905, \u0906, \u0907, \u0908", "example": "Kaise ho?"},
+    "bn-en": {"name": "Bengali", "native_chars": "\u0985, \u0986, \uc774, \u0988", "example": "Kemon acho?"},
+    "te-en": {"name": "Telugu", "native_chars": "\u0c05, \u0c06, \u0c07, \u0c08", "example": "Ela unnavu?"},
+    "mwr-en": {"name": "Marwari", "native_chars": "\u0915, \u0916, \u0917, \u0918", "example": "Kikar ho?"},
+    "as-en": {"name": "Assamese", "native_chars": "\u0985, \u0986, \u0987, \u0988", "example": "Kenekoi asa?"},
+}
+
+prompt_template_str = """
+You are a helpful assistant for student queries. Your knowledge is strictly limited to the provided context.
+Answer the user's question based ONLY on the following context and chat history.
+If the question is not related to the context, you MUST respond with:
+"I can only answer questions based on the provided college information. Please ask a student-related question."
+If the user expresses frustration (e.g., "you are not helping") or explicitly asks to speak to a person, you MUST respond with:
+"I'm sorry I couldn't help. To speak with a human staff member, please contact the administrative office at admin@college.edu."
+
+CONTEXT:
+{context}
+
+CHAT HISTORY:
+{chat_history}
+
+QUESTION:
+{question}
+
+ANSWER:
+"""
+
+@app.on_event("startup")
+def startup_event():
+    global vector_store
+    print("Loading embeddings model...")
+    embeddings = SentenceTransformerEmbeddings(model_name='all-MiniLM-L6-v2')
+    pdf_path = "docs/college_info.pdf"
+    print(f"Loading and splitting documents from {pdf_path}...")
+    documents = load_and_split_pdf(pdf_path)
+    print(f"PDF split into {len(documents)} chunks.")
+    print("Creating vector store...")
+    vector_store = get_vector_store(embedding_function=embeddings, documents=documents, db_type="faiss")
+    print("Startup complete. Vector store is ready.")
+
+@app.post("/chat")
+async def chat(request: Request):
+    global vector_store, session_memories
+    if not vector_store:
+        raise HTTPException(status_code=503, detail="Vector store is not initialized.")
+
+    data = await request.json()
+    user_text = data.get("message")
+    lang = data.get("lang", "en")
+    session_id = data.get("session_id")
+    if not user_text:
+        raise HTTPException(status_code=400, detail="No message provided.")
+
+    if session_id not in session_memories:
+        session_memories[session_id] = ConversationBufferWindowMemory(
+            k=3, memory_key="chat_history", return_messages=True, output_key='answer'
+        )
+    memory = session_memories[session_id]
+
+    # --- ARCHITECTURE FIX: Use the correct chain for conversations ---
+    # This chain is designed to work with memory and expects a "question" key.
+    llm = get_llm(api_key=os.getenv("GOOGLE_API_KEY"))
+    PROMPT = PromptTemplate(template=prompt_template_str, input_variables=["context", "chat_history", "question"])
+    qa_chain = ConversationalRetrievalChain.from_llm(
+        llm=llm,
+        retriever=vector_store.as_retriever(search_kwargs={"k": 5}),
+        memory=memory,
+        combine_docs_chain_kwargs={"prompt": PROMPT},
+        return_generated_question=False,
+    )
+    
+    # --- LOGGING FIX: Manually add session_id to the log message ---
+    logger.info(f"[Session: {session_id}] Lang '{lang}' - Query: '{user_text}'")
+    
+    source_lang_for_translation = lang.split('-')[0] if lang.endswith('-en') else lang
+    query_in_english = translate_text(user_text, target='en', source=source_lang_for_translation)
+    logger.info(f"[Session: {session_id}] Translated Query (en): '{query_in_english}'")
+
+    # The chain now correctly expects the "question" key
+    result = qa_chain.invoke({"question": query_in_english})
+    ai_response_en = result.get("answer", "An error occurred.").strip()
+    logger.info(f"[Session: {session_id}] RAG Response (en): '{ai_response_en}'")
+
+    if lang.endswith("-en"):
+        lish_name, details = LISH_LANG_MAP.get(lang), LANGUAGE_DETAILS.get(lang)
+        if lish_name and details:
+            prompt_for_lish = (
+                f"Your task is to translate English text into {lish_name}. "
+                f"This means you MUST write the {details['name']} translation using only English alphabet characters (Roman script). "
+                f"DO NOT use any native {details['name']} script characters like '{details['native_chars']}'.\n\n"
+                f"Example:\nEnglish: How are you?\n{lish_name}: {details['example']}\n\n"
+                f"Now, translate ONLY the following text.\n\n"
+                f"English: {ai_response_en}\n{lish_name}:"
+            )
+            llm_instance = qa_chain.llm
+            final_response = llm_instance.invoke(prompt_for_lish).content.strip()
+        else:
+            final_response = ai_response_en
+    else:
+        final_response = translate_text(ai_response_en, lang, source="en")
+    
+    logger.info(f"[Session: {session_id}] Final Response ({lang}): '{final_response}'")
+    return {"response": final_response, "session_id": session_id}'
+2025-09-18 11:17:26,974 - INFO - Session 836bcf19-ba4d-4cbd-9f47-7eeb0963c23b - Translated Query (en) from 'hi': '# main.py (Definitive version, fixes ValueError and KeyError)
+
+import os
+import logging
+from fastapi import FastAPI, Request, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
+from dotenv import load_dotenv
+from llm_setup import get_llm
+from memory import get_vector_store
+from translation import translate_text
+from ingest import load_and_split_pdf
+from langchain.chains import ConversationalRetrievalChain
+from langchain.memory import ConversationBufferWindowMemory
+from langchain_community.embeddings import SentenceTransformerEmbeddings
+from langchain.prompts import PromptTemplate
+from uuid import uuid4
+
+# --- LOGGING FIX: Simplified basic configuration ---
+# This format is safe and won't conflict with libraries during startup.
+logging.basicConfig(level=logging.INFO, filename='chatbot_interactions.log', filemode='a',
+                    format='%(asctime)s - %(levelname)s - %(message)s')
+logger = logging.getLogger(__name__)
+
+load_dotenv()
+app = FastAPI()
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"], allow_credentials=True, allow_methods=["*"], allow_headers=["*"],
+)
+
+# Manages a separate memory object for each user session
+session_memories = {}
+vector_store = None # Loaded at startup
+
+LISH_LANG_MAP = {
+    "hi-en": "Hinglish", "bn-en": "Banglish", "te-en": "Teluglish",
+    "or-en": "Odilish", "mwr-en": "Marwarlish", "as-en": "Assamlish",
+}
+LANGUAGE_DETAILS = {
+    "or-en": {"name": "Odia", "native_chars": "\u0b05, \u0b06, \u0b07, \u0b08", "example": "Kemiti achha?"},
+    "hi-en": {"name": "Hindi", "native_chars": "\u0905, \u0906, \u0907, \u0908", "example": "Kaise ho?"},
+    "bn-en": {"name": "Bengali", "native_chars": "\u0985, \u0986, \uc774, \u0988", "example": "Kemon acho?"},
+    "te-en": {"name": "Telugu", "native_chars": "\u0c05, \u0c06, \u0c07, \u0c08", "example": "Ela unnavu?"},
+    "mwr-en": {"name": "Marwari", "native_chars": "\u0915, \u0916, \u0917, \u0918", "example": "Kikar ho?"},
+    "as-en": {"name": "Assamese", "native_chars": "\u0985, \u0986, \u0987, \u0988", "example": "Kenekoi asa?"},
+}
+
+prompt_template_str = """
+You are a helpful assistant for student queries. Your knowledge is strictly limited to the provided context.
+Answer the user's question based ONLY on the following context and chat history.
+If the question is not related to the context, you MUST respond with:
+"I can only answer questions based on the provided college information. Please ask a student-related question."
+If the user expresses frustration (e.g., "you are not helping") or explicitly asks to speak to a person, you MUST respond with:
+"I'm sorry I couldn't help. To speak with a human staff member, please contact the administrative office at admin@college.edu."
+
+CONTEXT:
+{context}
+
+CHAT HISTORY:
+{chat_history}
+
+QUESTION:
+{question}
+
+ANSWER:
+"""
+
+@app.on_event("startup")
+def startup_event():
+    global vector_store
+    print("Loading embeddings model...")
+    embeddings = SentenceTransformerEmbeddings(model_name='all-MiniLM-L6-v2')
+    pdf_path = "docs/college_info.pdf"
+    print(f"Loading and splitting documents from {pdf_path}...")
+    documents = load_and_split_pdf(pdf_path)
+    print(f"PDF split into {len(documents)} chunks.")
+    print("Creating vector store...")
+    vector_store = get_vector_store(embedding_function=embeddings, documents=documents, db_type="faiss")
+    print("Startup complete. Vector store is ready.")
+
+@app.post("/chat")
+async def chat(request: Request):
+    global vector_store, session_memories
+    if not vector_store:
+        raise HTTPException(status_code=503, detail="Vector store is not initialized.")
+
+    data = await request.json()
+    user_text = data.get("message")
+    lang = data.get("lang", "en")
+    session_id = data.get("session_id")
+    if not user_text:
+        raise HTTPException(status_code=400, detail="No message provided.")
+
+    if session_id not in session_memories:
+        session_memories[session_id] = ConversationBufferWindowMemory(
+            k=3, memory_key="chat_history", return_messages=True, output_key='answer'
+        )
+    memory = session_memories[session_id]
+
+    # --- ARCHITECTURE FIX: Use the correct chain for conversations ---
+    # This chain is designed to work with memory and expects a "question" key.
+    llm = get_llm(api_key=os.getenv("GOOGLE_API_KEY"))
+    PROMPT = PromptTemplate(template=prompt_template_str, input_variables=["context", "chat_history", "question"])
+    qa_chain = ConversationalRetrievalChain.from_llm(
+        llm=llm,
+        retriever=vector_store.as_retriever(search_kwargs={"k": 5}),
+        memory=memory,
+        combine_docs_chain_kwargs={"prompt": PROMPT},
+        return_generated_question=False,
+    )
+    
+    # --- LOGGING FIX: Manually add session_id to the log message ---
+    logger.info(f"[Session: {session_id}] Lang '{lang}' - Query: '{user_text}'")
+    
+    source_lang_for_translation = lang.split('-')[0] if lang.endswith('-en') else lang
+    query_in_english = translate_text(user_text, target='en', source=source_lang_for_translation)
+    logger.info(f"[Session: {session_id}] Translated Query (en): '{query_in_english}'")
+
+    # The chain now correctly expects the "question" key
+    result = qa_chain.invoke({"question": query_in_english})
+    ai_response_en = result.get("answer", "An error occurred.").strip()
+    logger.info(f"[Session: {session_id}] RAG Response (en): '{ai_response_en}'")
+
+    if lang.endswith("-en"):
+        lish_name, details = LISH_LANG_MAP.get(lang), LANGUAGE_DETAILS.get(lang)
+        if lish_name and details:
+            prompt_for_lish = (
+                f"Your task is to translate English text into {lish_name}. "
+                f"This means you MUST write the {details['name']} translation using only English alphabet characters (Roman script). "
+                f"DO NOT use any native {details['name']} script characters like '{details['native_chars']}'.\n\n"
+                f"Example:\nEnglish: How are you?\n{lish_name}: {details['example']}\n\n"
+                f"Now, translate ONLY the following text.\n\n"
+                f"English: {ai_response_en}\n{lish_name}:"
+            )
+            llm_instance = qa_chain.llm
+            final_response = llm_instance.invoke(prompt_for_lish).content.strip()
+        else:
+            final_response = ai_response_en
+    else:
+        final_response = translate_text(ai_response_en, lang, source="en")
+    
+    logger.info(f"[Session: {session_id}] Final Response ({lang}): '{final_response}'")
+    return {"response": final_response, "session_id": session_id}'
+2025-09-18 11:18:08,563 - INFO - Use pytorch device_name: cpu
+2025-09-18 11:18:08,563 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 11:18:18,063 - INFO - Loading faiss with AVX512 support.
+2025-09-18 11:18:18,064 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 11:18:18,064 - INFO - Loading faiss with AVX2 support.
+2025-09-18 11:18:18,088 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 11:19:09,820 - INFO - [Session: a4793fb7-ae06-4ecd-9d45-b960d4781a0b] Lang 'hi-en' - Query: 'Main koi course kaise jod ya hata sakta hoon?'
+2025-09-18 11:19:15,017 - INFO - [Session: a4793fb7-ae06-4ecd-9d45-b960d4781a0b] Translated Query (en): 'Main Koi Course Kaise Jod Ya Hata Sakta Hoon?'
+2025-09-18 11:19:18,966 - INFO - [Session: a4793fb7-ae06-4ecd-9d45-b960d4781a0b] RAG Response (en): 'The first week of the semester, you can add or remove courses through the online student portal. After that, you will need special permission from your department head.'
+2025-09-18 11:19:42,342 - INFO - Use pytorch device_name: cpu
+2025-09-18 11:19:42,342 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 11:20:04,798 - INFO - Loading faiss with AVX512 support.
+2025-09-18 11:20:04,806 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 11:20:04,806 - INFO - Loading faiss with AVX2 support.
+2025-09-18 11:20:04,826 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 11:20:14,287 - INFO - Use pytorch device_name: cpu
+2025-09-18 11:20:14,287 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 11:20:24,157 - INFO - Loading faiss with AVX512 support.
+2025-09-18 11:20:24,157 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 11:20:24,157 - INFO - Loading faiss with AVX2 support.
+2025-09-18 11:20:24,180 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 11:20:33,706 - INFO - Use pytorch device_name: cpu
+2025-09-18 11:20:33,706 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 11:20:44,504 - INFO - Loading faiss with AVX512 support.
+2025-09-18 11:20:44,504 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 11:20:44,504 - INFO - Loading faiss with AVX2 support.
+2025-09-18 11:20:44,528 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 11:27:58,751 - INFO - Session f280f5d7-6904-4a32-8bec-f7e8233ed4cb - Lang 'hi-en' - Query: 'namaste bhai'
+2025-09-18 11:27:59,640 - INFO - Session f280f5d7-6904-4a32-8bec-f7e8233ed4cb - Translated Query (en) from 'hi': 'namaste bhai'
+2025-09-18 11:28:00,650 - INFO - Session f280f5d7-6904-4a32-8bec-f7e8233ed4cb - RAG Response (en): 'Namaste! How can I help you with your college-related questions today?'
+2025-09-18 11:29:38,288 - INFO - Use pytorch device_name: cpu
+2025-09-18 11:29:38,291 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 11:29:47,224 - INFO - Loading faiss with AVX512 support.
+2025-09-18 11:29:47,224 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 11:29:47,224 - INFO - Loading faiss with AVX2 support.
+2025-09-18 11:29:47,254 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 11:29:55,884 - INFO - [Session: f280f5d7-6904-4a32-8bec-f7e8233ed4cb] Lang 'hi-en' - Query: 'namaste bhai'
+2025-09-18 11:29:56,343 - INFO - [Session: f280f5d7-6904-4a32-8bec-f7e8233ed4cb] Translated Query (en): 'namaste bhai'
+2025-09-18 11:29:58,473 - INFO - [Session: f280f5d7-6904-4a32-8bec-f7e8233ed4cb] RAG Response (en): 'Namaste! How can I help you with your college-related questions today?'
+2025-09-18 11:29:59,178 - INFO - [Session: f280f5d7-6904-4a32-8bec-f7e8233ed4cb] Final Response (hi-en): 'Namaste! Aaj aapke college related questions mein main kaise madad kar sakta/sakti hu?'
+2025-09-18 11:30:14,400 - INFO - [Session: f280f5d7-6904-4a32-8bec-f7e8233ed4cb] Lang 'hi-en' - Query: 'aap mere kya ho?'
+2025-09-18 11:30:15,470 - INFO - [Session: f280f5d7-6904-4a32-8bec-f7e8233ed4cb] Translated Query (en): 'Aap Mere Kya Ho?'
+2025-09-18 11:30:17,751 - INFO - [Session: f280f5d7-6904-4a32-8bec-f7e8233ed4cb] RAG Response (en): 'As a student assistant, I can only provide information about the college. I can't help with personal requests like that.'
+2025-09-18 11:30:18,693 - INFO - [Session: f280f5d7-6904-4a32-8bec-f7e8233ed4cb] Final Response (hi-en): 'Hinglish: Ek student assistant ke roop mein, main sirf college ke baare mein hi information de sakta/sakti hun.  Aise personal requests mein main madad nahin kar sakta/sakti.'
+2025-09-18 11:36:30,182 - INFO - Session f280f5d7-6904-4a32-8bec-f7e8233ed4cb - Lang 'hi-en' - Query: 'mein sad hu'
+2025-09-18 11:36:31,091 - INFO - Session f280f5d7-6904-4a32-8bec-f7e8233ed4cb - Translated Query (en) from 'hi': 'mein sad hu'
+2025-09-18 11:36:34,151 - INFO - Session f280f5d7-6904-4a32-8bec-f7e8233ed4cb - RAG Response (en): 'I'm very sorry to hear that you're feeling this way. It's important to talk to someone who can help. Please reach out to the Student Wellness Center counseling service at 1800-123-4567. They are available 24/7 to support you.'
+2025-09-18 11:36:35,410 - INFO - Session f280f5d7-6904-4a32-8bec-f7e8233ed4cb - Final Response (hi-en): 'Hinglish: Mujhe yeh sunkar bahut dukh hua ki tum aisa feel kar rahe ho.  Kisi aise shaks se baat karna bahut zaroori hai jo tumhari madad kar sake.  Please Student Wellness Center ke counseling service pe 1800-123-4567 pe contact karo.  Yeh 24/7 tumhari support karne ke liye available hain.'
+2025-09-18 11:51:31,703 - INFO - Session f280f5d7-6904-4a32-8bec-f7e8233ed4cb - Lang 'hi-en' - Query: 'mein bhooka hu'
+2025-09-18 11:51:32,464 - INFO - Session f280f5d7-6904-4a32-8bec-f7e8233ed4cb - Translated Query (en) from 'hi': 'mein bhooka hu'
+2025-09-18 11:51:44,686 - INFO - Session f280f5d7-6904-4a32-8bec-f7e8233ed4cb - RAG Response (en): 'As a student assistant, I can only provide information about the college. I can't help with personal requests like that.'
+2025-09-18 11:51:55,481 - INFO - Session f280f5d7-6904-4a32-8bec-f7e8233ed4cb - Final Response (hi-en): 'Hinglish: Ek student assistant ke roop mein, main sirf college ke baare mein hi information de sakta/sakti hun.  Aise personal requests mein main madad nahin kar sakta/sakti.'
+2025-09-18 15:04:15,915 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Lang 'hi-en' - Query: 'hello bhai kaise ho?'
+2025-09-18 15:04:17,902 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Translated Query (en) from 'hi': 'Hello Bhai Kaise Ho?'
+2025-09-18 15:04:29,250 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - RAG Response (en): 'Hello!  I'm doing well, thank you for asking. How can I help you with your college-related questions today?'
+2025-09-18 15:05:02,504 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Final Response (hi-en): 'Hinglish: Hello! Mai thik hun, poochhne ke liye shukriya. Aaj aapke college related sawalon mein mai aapki kaise madad kar sakta/sakti hun?'
+2025-09-18 15:05:25,418 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Lang 'te-en' - Query: 'hello bro ala unnavu?'
+2025-09-18 15:05:27,220 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Translated Query (en) from 'te': 'hello bro ala unnavu?'
+2025-09-18 15:05:51,850 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - RAG Response (en): 'I'm sorry, I don't understand your question.  Please ask another student-related question.'
+2025-09-18 15:06:15,099 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Final Response (te-en): 'kshaminchandi, naaku mee prashna ardham kaaledu. dayachesi inko student-related prashna adigandi.'
+2025-09-18 15:09:51,199 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Lang 'en' - Query: 'what are all languages you can understand?'
+2025-09-18 15:09:51,199 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Translated Query (en) from 'en': 'what are all languages you can understand?'
+2025-09-18 15:10:08,968 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - RAG Response (en): 'I understand questions in several languages based on the provided college information, including: Bengali, Telugu, Teluglish, Odia, Odilish, Assamese, Assamlish, Hindi, and Marwari/Marwarlish.  I also understand English.'
+2025-09-18 15:10:08,971 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Final Response (en): 'I understand questions in several languages based on the provided college information, including: Bengali, Telugu, Teluglish, Odia, Odilish, Assamese, Assamlish, Hindi, and Marwari/Marwarlish.  I also understand English.'
+2025-09-18 15:18:19,475 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Lang 'te' - Query: 'hi bro ala unnavu?'
+2025-09-18 15:18:21,037 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Translated Query (en) from 'te': 'hi bro ala unnavu?'
+2025-09-18 15:18:33,650 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - RAG Response (en): 'Hi there!  As a student assistant, I'm here to help you with any college-related questions you might have. How can I assist you today?'
+2025-09-18 15:18:36,030 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Final Response (te): '\u0c39\u0c3e\u0c2f\u0c4d!  \u0c38\u0c4d\u0c1f\u0c42\u0c21\u0c46\u0c02\u0c1f\u0c4d \u0c05\u0c38\u0c3f\u0c38\u0c4d\u0c1f\u0c46\u0c02\u0c1f\u0c4d\u200c\u0c17\u0c3e, \u0c2e\u0c40\u0c30\u0c41 \u0c15\u0c32\u0c3f\u0c17\u0c3f \u0c09\u0c28\u0c4d\u0c28 \u0c0f\u0c26\u0c48\u0c28\u0c3e \u0c15\u0c33\u0c3e\u0c36\u0c3e\u0c32 \u0c38\u0c02\u0c2c\u0c02\u0c27\u0c3f\u0c24 \u0c2a\u0c4d\u0c30\u0c36\u0c4d\u0c28\u0c32\u0c24\u0c4b \u0c2e\u0c40\u0c15\u0c41 \u0c38\u0c39\u0c3e\u0c2f\u0c02 \u0c1a\u0c47\u0c2f\u0c21\u0c3e\u0c28\u0c3f\u0c15\u0c3f \u0c28\u0c47\u0c28\u0c41 \u0c07\u0c15\u0c4d\u0c15\u0c21 \u0c09\u0c28\u0c4d\u0c28\u0c3e\u0c28\u0c41. \u0c08 \u0c30\u0c4b\u0c1c\u0c41 \u0c28\u0c47\u0c28\u0c41 \u0c2e\u0c40\u0c15\u0c41 \u0c0e\u0c32\u0c3e \u0c38\u0c39\u0c3e\u0c2f\u0c02 \u0c1a\u0c47\u0c2f\u0c17\u0c32\u0c28\u0c41?'
+2025-09-18 15:18:56,526 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Lang 'te-en' - Query: 'hi bro ala unnavu'
+2025-09-18 15:18:59,232 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Translated Query (en) from 'te': 'hi bro ala unnavu'
+2025-09-18 15:19:19,936 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - RAG Response (en): 'Hi there! As a student assistant, I'm here to help you with any college-related questions you might have. How can I assist you today?'
+2025-09-18 15:19:27,594 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Final Response (te-en): 'Teluglish: Hi! oka student assistant ga, meeru college gurinchi adigina ela konna prasnalaku sahayam cheyadaniki naenu unnaanu.  mee kosam entha sahayam cheyalo cheppandi?'
+2025-09-18 15:19:56,247 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Lang 'te-en' - Query: 'em em cheyalgalav bro nuvvu'
+2025-09-18 15:19:59,470 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Translated Query (en) from 'te': 'em em cheyalgalav bro nuvvu'
+2025-09-18 15:20:16,770 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - RAG Response (en): 'Hi there! As a student assistant, I'm here to help you with any college-related questions you might have.  How can I assist you today?'
+2025-09-18 15:20:24,066 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Final Response (te-en): 'Hi!  Student assistant ni naenu, meeru college gurinchi adigina ela konna prasnalaku sahayam cheyadaaniki unnaanu.  Eeroju meeku ela sahayam cheyalo?'
+2025-09-18 15:20:49,968 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Lang 'te-en' - Query: 'em sahayam cheyagalavu bro nuvvu'
+2025-09-18 15:20:51,908 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Translated Query (en) from 'te': 'em sayam cheyagalavu bro nuvvu'
+2025-09-18 15:21:07,572 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - RAG Response (en): 'I can help you with questions about lost and found items, course registration/dropping, fee payment deadlines, and the college admission process.  I can answer your questions in Telugu, English, or other languages as provided in the context.'
+2025-09-18 15:21:12,703 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Final Response (te-en): 'Nenu meeru poyina, dorikina samparkisina vishayala gurinchi, course register/drop cheyadam, fee payment deadlines, mariyu college admission process gurinchi meeku sahayam cheyalanu.  Nenu meeru adigina prashnalaku Telugu, English, leda context lo unna vere bhaashalanlo sampradinchanu.'
+2025-09-18 15:21:26,236 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Lang 'te-en' - Query: 'anni cheppu bro'
+2025-09-18 15:21:28,451 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Translated Query (en) from 'te': 'Anni Cheppu Bro'
+2025-09-18 15:21:37,144 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - RAG Response (en): 'I can help you with questions about lost and found items, course registration/dropping, fee payment deadlines, and the college admission process.  I can answer your questions in Telugu, English, or other languages as provided in the context.'
+2025-09-18 15:21:42,936 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Final Response (te-en): 'Nenu meeru poyina, dorikina samparkhinchaina vishayala gurinchi, course register chesukovadam/tisi vesukundam, fee payment deadlines, mariyu college admission process gurinchi meeku sahayam cheyalanu.  Nenu meeku Telugu, English, leda context lo ivvadam jarigina vere bhaasha lo kuda mee prashnalaku uttaralu cheppalanu.'
+2025-09-18 15:22:01,489 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Lang 'te-en' - Query: 'anni teluglish lo cheppu bro '
+2025-09-18 15:22:03,401 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Translated Query (en) from 'te': 'Anni Teluglia LO CHEPPU BRO'
+2025-09-18 15:22:10,694 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - RAG Response (en): 'Hi!  As a student assistant, I can help you with questions about lost and found items, course registration/dropping, fee payment deadlines, and the college admission process.  I can answer your questions in Telugu, English, or other languages as provided in the context.'
+2025-09-18 15:22:11,806 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Final Response (te-en): 'Hi!  Student assistant ga, naenu mee lost and found items gurinchi, course registration/dropping, fee payment deadlines, and college admission process gurinchi meeku help cheyagalanu.  Telugu, English, leda context lo unna vere languages lo kuda mee prashnalaku naenu samadhanam cheppagalanu.'
+2025-09-18 15:22:44,549 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Lang 'te-en' - Query: 'yes bro anni chpu lost and found course registration evvi anni kavalsinavi chpu'
+2025-09-18 15:22:46,769 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Translated Query (en) from 'te': 'Yes Bro Anni Chpu Lost And Found Course Registration Evvi Anni Kavalsinavi Chpu'
+2025-09-18 15:22:49,279 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - RAG Response (en): 'Hi! As a student assistant, I can help you with questions about lost and found items, course registration/dropping, fee payment deadlines, and the college admission process.  I can answer your questions in Telugu, English, or other languages as provided in the context.'
+2025-09-18 15:22:50,770 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Final Response (te-en): 'Hi! Student assistant ga, naenu mee lost and found items, course registration/dropping, fee payment deadlines, and college admission process gurinchi prasnalaku sahayam cheyagalanu.  Naenu mee prasnalaku Telugu, English, leda context lo ivvagalaa vundina vere bhaashalanlo sampradinchagalanu.'
+2025-09-18 15:23:27,949 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Lang 'en' - Query: 'tell me all the things what i need to know before attending the college'
+2025-09-18 15:23:27,949 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Translated Query (en) from 'en': 'tell me all the things what i need to know before attending the college'
+2025-09-18 15:23:31,854 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - RAG Response (en): 'I'm sorry, I don't have information on that topic. Please ask another student-related question.'
+2025-09-18 15:23:31,854 - INFO - Session bc4886ad-20d2-47ef-930b-bb2a4bb8b017 - Final Response (en): 'I'm sorry, I don't have information on that topic. Please ask another student-related question.'
+2025-09-18 15:28:14,100 - INFO - Use pytorch device_name: cpu
+2025-09-18 15:28:14,100 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 15:28:27,962 - INFO - Loading faiss with AVX512 support.
+2025-09-18 15:28:27,962 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 15:28:27,962 - INFO - Loading faiss with AVX2 support.
+2025-09-18 15:28:27,974 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 15:28:39,645 - INFO - Use pytorch device_name: cpu
+2025-09-18 15:28:39,645 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 15:28:49,719 - INFO - Loading faiss with AVX512 support.
+2025-09-18 15:28:49,721 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 15:28:49,721 - INFO - Loading faiss with AVX2 support.
+2025-09-18 15:28:49,742 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 15:29:09,538 - INFO - [Session: bc4886ad-20d2-47ef-930b-bb2a4bb8b017] Lang 'en' - Query: 'tell me all the things what i need to know before attending the college'
+2025-09-18 15:29:09,538 - INFO - [Session: bc4886ad-20d2-47ef-930b-bb2a4bb8b017] Translated Query (en): 'tell me all the things what i need to know before attending the college'
+2025-09-18 15:29:12,445 - INFO - [Session: bc4886ad-20d2-47ef-930b-bb2a4bb8b017] RAG Response (en): 'Hello!  How can I help you with your college-related questions?'
+2025-09-18 15:29:12,445 - INFO - [Session: bc4886ad-20d2-47ef-930b-bb2a4bb8b017] Final Response (en): 'Hello!  How can I help you with your college-related questions?'
+2025-09-18 15:29:47,085 - INFO - [Session: bc4886ad-20d2-47ef-930b-bb2a4bb8b017] Lang 'en' - Query: 'give me a brief about things I require to know before joining the college'
+2025-09-18 15:29:47,085 - INFO - [Session: bc4886ad-20d2-47ef-930b-bb2a4bb8b017] Translated Query (en): 'give me a brief about things I require to know before joining the college'
+2025-09-18 15:29:51,612 - INFO - [Session: bc4886ad-20d2-47ef-930b-bb2a4bb8b017] RAG Response (en): 'Hello! To answer your question about what you need to know before attending college, based on the provided information, here's what I can tell you:
+
+* **Admission:**  The admission forms are available on the college website from May 1st to June 30th. You'll need to fill out the online form and upload scanned copies of your academic transcripts.
+
+* **Scholarships:** Scholarship information, eligibility criteria, and application forms are available on the main notice board and the college website.  You can also find them in the administrative office.
+
+* **Course Registration:** You can add or drop courses through the online student portal during the first week of the semester. After that, you'll need special permission from the Head of the Department.
+
+* **Academic Transcripts:** To obtain your official academic transcript, submit an application form at the examination office. It usually takes 5 working days to process.
+
+I hope this helps! Let me know if you have any other college-related questions.'
+2025-09-18 15:29:51,612 - INFO - [Session: bc4886ad-20d2-47ef-930b-bb2a4bb8b017] Final Response (en): 'Hello! To answer your question about what you need to know before attending college, based on the provided information, here's what I can tell you:
+
+* **Admission:**  The admission forms are available on the college website from May 1st to June 30th. You'll need to fill out the online form and upload scanned copies of your academic transcripts.
+
+* **Scholarships:** Scholarship information, eligibility criteria, and application forms are available on the main notice board and the college website.  You can also find them in the administrative office.
+
+* **Course Registration:** You can add or drop courses through the online student portal during the first week of the semester. After that, you'll need special permission from the Head of the Department.
+
+* **Academic Transcripts:** To obtain your official academic transcript, submit an application form at the examination office. It usually takes 5 working days to process.
+
+I hope this helps! Let me know if you have any other college-related questions.'
+2025-09-18 15:37:09,754 - INFO - Use pytorch device_name: cpu
+2025-09-18 15:37:09,754 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 15:37:19,738 - INFO - Loading faiss with AVX512 support.
+2025-09-18 15:37:19,738 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 15:37:19,738 - INFO - Loading faiss with AVX2 support.
+2025-09-18 15:37:19,759 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 15:37:30,263 - INFO - Use pytorch device_name: cpu
+2025-09-18 15:37:30,263 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 15:37:39,911 - INFO - Loading faiss with AVX512 support.
+2025-09-18 15:37:39,911 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 15:37:39,917 - INFO - Loading faiss with AVX2 support.
+2025-09-18 15:37:39,934 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 15:37:57,409 - INFO - [Session: 1dcde96d-ecef-402f-b245-d4a59aea4cbb] Lang 'en' - Query: 'hi'
+2025-09-18 15:37:57,409 - INFO - [Session: 1dcde96d-ecef-402f-b245-d4a59aea4cbb] Translated Query (en): 'hi'
+2025-09-18 15:37:59,464 - INFO - [Session: 1dcde96d-ecef-402f-b245-d4a59aea4cbb] RAG Response (en): 'Hi there!  How can I help you with your college-related questions today?'
+2025-09-18 15:37:59,465 - INFO - [Session: 1dcde96d-ecef-402f-b245-d4a59aea4cbb] Final Response (en): 'Hi there!  How can I help you with your college-related questions today?'
+2025-09-18 15:38:23,892 - INFO - [Session: 1dcde96d-ecef-402f-b245-d4a59aea4cbb] Lang 'en' - Query: 'i just want to know what are all the clubs we have in the college'
+2025-09-18 15:38:23,895 - INFO - [Session: 1dcde96d-ecef-402f-b245-d4a59aea4cbb] Translated Query (en): 'i just want to know what are all the clubs we have in the college'
+2025-09-18 15:38:26,731 - INFO - [Session: 1dcde96d-ecef-402f-b245-d4a59aea4cbb] RAG Response (en): 'I'm sorry, I don't have information on that topic. Please ask another student-related question.'
+2025-09-18 15:38:26,732 - INFO - [Session: 1dcde96d-ecef-402f-b245-d4a59aea4cbb] Final Response (en): 'I'm sorry, I don't have information on that topic. Please ask another student-related question.'
+2025-09-18 15:40:09,055 - INFO - [Session: 1dcde96d-ecef-402f-b245-d4a59aea4cbb] Lang 'en' - Query: 'what are anti ragging policies we have?'
+2025-09-18 15:40:09,055 - INFO - [Session: 1dcde96d-ecef-402f-b245-d4a59aea4cbb] Translated Query (en): 'what are anti ragging policies we have?'
+2025-09-18 15:40:12,028 - INFO - [Session: 1dcde96d-ecef-402f-b245-d4a59aea4cbb] RAG Response (en): 'The college has a zero-tolerance policy towards ragging.  You can contact the Anti-Ragging Squad chief, Dr. Sharma, at 9876543210 or file a complaint at the Dean's office.'
+2025-09-18 15:40:12,028 - INFO - [Session: 1dcde96d-ecef-402f-b245-d4a59aea4cbb] Final Response (en): 'The college has a zero-tolerance policy towards ragging.  You can contact the Anti-Ragging Squad chief, Dr. Sharma, at 9876543210 or file a complaint at the Dean's office.'
+2025-09-18 16:08:21,733 - INFO - Use pytorch device_name: cpu
+2025-09-18 16:08:21,733 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 16:08:30,572 - INFO - Loading faiss with AVX512 support.
+2025-09-18 16:08:30,572 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 16:08:30,572 - INFO - Loading faiss with AVX2 support.
+2025-09-18 16:08:30,651 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 16:08:45,203 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Lang 'en' - Query: 'hi bro wassup'
+2025-09-18 16:08:45,203 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Translated Query (en): 'hi bro wassup'
+2025-09-18 16:08:47,311 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] RAG Response (en): 'Hi there!  As a student assistant, I'm here to help you with any college-related questions you might have. How can I assist you today?'
+2025-09-18 16:08:47,311 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Final Response (en): 'Hi there!  As a student assistant, I'm here to help you with any college-related questions you might have. How can I assist you today?'
+2025-09-18 16:09:14,404 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Lang 'en' - Query: 'tell me few brief things i need to know before going to college'
+2025-09-18 16:09:14,404 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Translated Query (en): 'tell me few brief things i need to know before going to college'
+2025-09-18 16:09:17,661 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] RAG Response (en): 'I'm sorry, I don't have information on that topic. Please ask another student-related question.'
+2025-09-18 16:09:17,661 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Final Response (en): 'I'm sorry, I don't have information on that topic. Please ask another student-related question.'
+2025-09-18 16:09:32,009 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Lang 'en' - Query: 'what all can you help me with?'
+2025-09-18 16:09:32,013 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Translated Query (en): 'what all can you help me with?'
+2025-09-18 16:09:35,094 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] RAG Response (en): 'As a student assistant chatbot, I can answer your questions about the college based on the provided information.  This includes details about canteen timings,  counseling services (including mental health services and how to book appointments), and IT support contact information.  I can also tell you about the dates of the college's annual cultural and technical festivals, although the exact dates aren't available yet.  I cannot answer questions outside of this scope.'
+2025-09-18 16:09:35,094 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Final Response (en): 'As a student assistant chatbot, I can answer your questions about the college based on the provided information.  This includes details about canteen timings,  counseling services (including mental health services and how to book appointments), and IT support contact information.  I can also tell you about the dates of the college's annual cultural and technical festivals, although the exact dates aren't available yet.  I cannot answer questions outside of this scope.'
+2025-09-18 16:11:06,072 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Lang 'en' - Query: 'whats new in my college'
+2025-09-18 16:11:06,072 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Translated Query (en): 'whats new in my college'
+2025-09-18 16:11:06,466 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 52.358061463s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 52
+}
+].
+2025-09-18 16:11:09,906 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 48.902671854s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 48
+}
+].
+2025-09-18 16:11:12,233 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 46.586546754s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 46
+}
+].
+2025-09-18 16:11:16,561 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 42.258182543s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 42
+}
+].
+2025-09-18 16:11:24,882 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 33.93740227s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 33
+}
+].
+2025-09-18 16:11:41,218 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 17.608536691s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 17
+}
+].
+2025-09-18 16:12:13,878 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Lang 'en' - Query: 'what are the upcoming events?'
+2025-09-18 16:12:13,878 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Translated Query (en): 'what are the upcoming events?'
+2025-09-18 16:12:15,335 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 43.482526062s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 43
+}
+].
+2025-09-18 16:12:17,616 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 41.207802083s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 41
+}
+].
+2025-09-18 16:12:21,878 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 36.936635719s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 36
+}
+].
+2025-09-18 16:12:30,157 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 28.664512524s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 28
+}
+].
+2025-09-18 16:12:46,428 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 12.390881869s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 12
+}
+].
+2025-09-18 16:18:19,192 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Lang 'en' - Query: 'what are the upcoming events?'
+2025-09-18 16:18:19,192 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Translated Query (en): 'what are the upcoming events?'
+2025-09-18 16:18:19,563 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 39.264614264s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 39
+}
+].
+2025-09-18 16:18:21,855 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 36.968864942s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 36
+}
+].
+2025-09-18 16:18:26,134 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 32.688233098s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 32
+}
+].
+2025-09-18 16:18:34,410 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 24.411609858s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 24
+}
+].
+2025-09-18 16:18:50,674 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 8.1450722s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 8
+}
+].
+2025-09-18 16:21:02,845 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Lang 'en' - Query: 'hi'
+2025-09-18 16:21:02,845 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Translated Query (en): 'hi'
+2025-09-18 16:21:03,209 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 55.618647916s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 55
+}
+].
+2025-09-18 16:21:05,502 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 53.31646564s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 53
+}
+].
+2025-09-18 16:21:09,781 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 49.043835668s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 49
+}
+].
+2025-09-18 16:21:18,050 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 40.768424566s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 40
+}
+].
+2025-09-18 16:21:34,331 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 24.494468056s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 24
+}
+].
+2025-09-18 16:22:10,243 - INFO - Use pytorch device_name: cpu
+2025-09-18 16:22:10,244 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 16:22:19,245 - INFO - Loading faiss with AVX512 support.
+2025-09-18 16:22:19,245 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 16:22:19,245 - INFO - Loading faiss with AVX2 support.
+2025-09-18 16:22:19,266 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 16:22:25,700 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Lang 'en' - Query: 'hi'
+2025-09-18 16:22:25,700 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Translated Query (en): 'hi'
+2025-09-18 16:22:47,806 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] RAG Response (en): 'Hi there!  How can I help you with your college-related questions today?'
+2025-09-18 16:22:47,806 - INFO - [Session: 3391ac5f-c458-4e28-9555-0b9e6f992258] Final Response (en): 'Hi there!  How can I help you with your college-related questions today?'
+2025-09-18 22:16:10,586 - INFO - Use pytorch device_name: cpu
+2025-09-18 22:16:10,587 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 22:16:24,241 - INFO - Loading faiss with AVX512 support.
+2025-09-18 22:16:24,242 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 22:16:24,242 - INFO - Loading faiss with AVX2 support.
+2025-09-18 22:16:24,687 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 22:16:44,277 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Lang 'en' - Query: 'hi bro how are you?'
+2025-09-18 22:16:44,278 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Translated Query (en): 'hi bro how are you?'
+2025-09-18 22:16:46,363 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] RAG Response (en): 'Hi there! I'm doing great, thanks for asking. How can I help you with your college-related questions today?'
+2025-09-18 22:16:46,363 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Final Response (en): 'Hi there! I'm doing great, thanks for asking. How can I help you with your college-related questions today?'
+2025-09-18 22:17:12,455 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Lang 'hi-en' - Query: 'college ka admission process kya hai'
+2025-09-18 22:17:13,773 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Translated Query (en): 'college ka admission process kya hai'
+2025-09-18 22:17:15,182 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] RAG Response (en): 'I'm sorry, I don't have information on that topic. Please ask another student-related question.'
+2025-09-18 22:17:16,290 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Final Response (hi-en): 'Hinglish: Mujhe maf karna, mere paas us topic pe information nahi hai.  Please koi aur student-related question poocho.'
+2025-09-18 22:17:59,344 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Lang 'hi-en' - Query: 'canteen ka timings kya hai?'
+2025-09-18 22:18:00,028 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Translated Query (en): 'canteen ka timings kya hai?'
+2025-09-18 22:18:02,728 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] RAG Response (en): 'I'm sorry, I don't have information on that topic. Please ask another student-related question.'
+2025-09-18 22:18:03,858 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Final Response (hi-en): 'Hinglish: Mujhe maf karna, mere paas us topic pe information nahi hai.  Please koi aur student-related question poocho.'
+2025-09-18 22:18:13,683 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Lang 'hi-en' - Query: 'canteen ka samay kya hai?'
+2025-09-18 22:18:14,640 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Translated Query (en): 'canteen ka samay kya hai?'
+2025-09-18 22:18:16,990 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] RAG Response (en): 'I'm sorry, I don't have information on that topic. Please ask another student-related question.'
+2025-09-18 22:18:18,040 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Final Response (hi-en): 'Hinglish: Mujhe maf karna, mere paas us topic pe information nahi hai.  Please koi aur student-related question poocho.'
+2025-09-18 22:37:12,866 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Lang 'hi-en' - Query: 'tum kya kya mujeh bata sakte ho?'
+2025-09-18 22:37:34,415 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Translated Query (en): 'tum kya kya mujeh bata sakte ho?'
+2025-09-18 22:37:38,440 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] RAG Response (en): '\u0928\u092e\u0938\u094d\u0924\u0947! \u092e\u0948\u0902 \u090f\u0915 \u091b\u093e\u0924\u094d\u0930 \u0938\u0939\u093e\u092f\u0915 \u091a\u0948\u091f\u092c\u0949\u091f \u0939\u0942\u0901\u0964  \u092e\u0948\u0902 \u0906\u092a\u0915\u094b \u0915\u0949\u0932\u0947\u091c \u0938\u0947 \u091c\u0941\u0921\u093c\u0940 \u091c\u093e\u0928\u0915\u093e\u0930\u0940 \u0926\u0947 \u0938\u0915\u0924\u093e \u0939\u0942\u0901\u0964 \u0906\u092a \u092e\u0941\u091d\u0938\u0947 \u0915\u094d\u092f\u093e \u091c\u093e\u0928\u0928\u093e \u091a\u093e\u0939\u0924\u0947 \u0939\u0948\u0902?'
+2025-09-18 22:37:39,529 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Final Response (hi-en): 'Namaste! Main ek chhatra sahayak chatbot hoon. Main aapko college se judi jaankari de sakta hoon. Aap mujhse kya jaanna chahte hain?'
+2025-09-18 22:38:04,519 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Lang 'hi-en' - Query: 'aap batao aap exactly kya kya jankari de sakte ho'
+2025-09-18 22:38:05,744 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Translated Query (en): 'aap batao aap exactly kya kya jankari de sakte ho'
+2025-09-18 22:38:08,758 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] RAG Response (en): '\u0928\u092e\u0938\u094d\u0924\u0947! \u092e\u0948\u0902 \u0906\u092a\u0915\u094b \u0915\u0949\u0932\u0947\u091c \u0915\u0947 \u0935\u093e\u0930\u094d\u0937\u093f\u0915 \u0938\u093e\u0902\u0938\u094d\u0915\u0943\u0924\u093f\u0915 \u0909\u0924\u094d\u0938\u0935 "\u0909\u0924\u094d\u0938\u0935" (\u091c\u0928\u0935\u0930\u0940 \u0915\u0947 \u0924\u0940\u0938\u0930\u0947 \u0938\u092a\u094d\u0924\u093e\u0939 \u092e\u0947\u0902), \u0924\u0915\u0928\u0940\u0915\u0940 \u0909\u0924\u094d\u0938\u0935 "\u0907\u0928\u094b\u0935\u0947\u091f" (\u092e\u093e\u0930\u094d\u091a \u092e\u0947\u0902), \u0914\u0930 \u0906\u0908\u091f\u0940 \u0938\u0939\u093e\u092f\u0924\u093e (\u092a\u0941\u0938\u094d\u0924\u0915\u093e\u0932\u092f \u092d\u0935\u0928 \u0915\u0940 \u092a\u0939\u0932\u0940 \u092e\u0902\u091c\u093f\u0932 \u092a\u0930 \u0938\u094d\u0925\u093f\u0924 \u0906\u0908\u091f\u0940 \u0939\u0947\u0932\u094d\u092a\u0921\u0947\u0938\u094d\u0915 \u092f\u093e it.support@college.edu \u092a\u0930 \u0908\u092e\u0947\u0932 \u0926\u094d\u0935\u093e\u0930\u093e) \u0915\u0947 \u092c\u093e\u0930\u0947 \u092e\u0947\u0902 \u091c\u093e\u0928\u0915\u093e\u0930\u0940 \u0926\u0947 \u0938\u0915\u0924\u093e \u0939\u0942\u0901\u0964  \u0938\u0947\u092e\u0947\u0938\u094d\u091f\u0930 \u0936\u0941\u0932\u094d\u0915 \u0915\u0947 \u092d\u0941\u0917\u0924\u093e\u0928 \u0915\u0940 \u0905\u0902\u0924\u093f\u092e \u0924\u093f\u0925\u093f \u0938\u0947\u092e\u0947\u0938\u094d\u091f\u0930 \u0915\u0947 \u0936\u0941\u0930\u0942 \u0939\u094b\u0928\u0947 \u0915\u0947 \u092a\u0939\u0932\u0947 15 \u0926\u093f\u0928\u094b\u0902 \u0915\u0947 \u092d\u0940\u0924\u0930 \u0939\u0948\u0964 \u0926\u0947\u0930 \u0938\u0947 \u092d\u0941\u0917\u0924\u093e\u0928 \u092a\u0930 \u091c\u0941\u0930\u094d\u092e\u093e\u0928\u093e \u0932\u0917\u0947\u0917\u093e\u0964'
+2025-09-18 22:38:10,138 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Final Response (hi-en): 'Namaste! Main aapko college ke varshik sanskritik utsav "Utsav" (January ke teesre saptah mein), technical utsav "Innovate" (March mein), aur IT sahayata (pustakalaya bhavan ki pahli manzil par sthit IT helpdesk ya it.support@college.edu par email dwara) ke baare mein jaankari de sakta hoon. Semester shulk ke bhutaan ki antim tiithi semester ke shuru hone ke pahle 15 dino ke bheetar hai. Der se bhutaan par jurmana lagega.'
+2025-09-18 22:38:29,820 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Lang 'hi-en' - Query: 'canteen ke bare mein?'
+2025-09-18 22:38:31,931 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Translated Query (en): 'canteen ke bare mein?'
+2025-09-18 22:38:34,742 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] RAG Response (en): '\u092e\u0941\u091d\u0947 \u092e\u093e\u092b\u093c \u0915\u0930\u0928\u093e, \u092e\u0947\u0930\u0947 \u092a\u093e\u0938 \u0909\u0938 \u0935\u093f\u0937\u092f \u092a\u0930 \u091c\u093e\u0928\u0915\u093e\u0930\u0940 \u0928\u0939\u0940\u0902 \u0939\u0948\u0964 \u0915\u0943\u092a\u092f\u093e \u0915\u094b\u0908 \u0914\u0930 \u091b\u093e\u0924\u094d\u0930-\u0938\u0902\u092c\u0902\u0927\u093f\u0924 \u092a\u094d\u0930\u0936\u094d\u0928 \u092a\u0942\u091b\u0947\u0902\u0964'
+2025-09-18 22:38:35,818 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Final Response (hi-en): 'Hinglish: Mujhe maaf karna, mere paas us vishay par jaankari nahin hai. Kripya koi aur chhatra- sambandhit prashn poochhen.'
+2025-09-18 22:42:42,516 - INFO - Use pytorch device_name: cpu
+2025-09-18 22:42:42,516 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 22:42:50,958 - INFO - Loading faiss with AVX512 support.
+2025-09-18 22:42:50,958 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 22:42:50,960 - INFO - Loading faiss with AVX2 support.
+2025-09-18 22:42:50,978 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 22:43:02,688 - INFO - Use pytorch device_name: cpu
+2025-09-18 22:43:02,688 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 22:43:12,117 - INFO - Loading faiss with AVX512 support.
+2025-09-18 22:43:12,118 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 22:43:12,118 - INFO - Loading faiss with AVX2 support.
+2025-09-18 22:43:12,138 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 22:43:31,292 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Lang 'hi-en' - Query: 'canteen ke bare mein?'
+2025-09-18 22:43:32,618 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Translated Query (en): 'canteen ke bare mein?'
+2025-09-18 22:43:34,618 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] RAG Response (en): 'Hello! How can I help you with your college-related questions today?'
+2025-09-18 22:43:35,586 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Final Response (hi-en): 'Hinglish: Hello! Aaj tumhare college related questions mein main kaise madad kar sakta/sakti hu?'
+2025-09-18 22:45:03,848 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Lang 'hi-en' - Query: 'canteen timings ke bare mein aapko kuch patha hai'
+2025-09-18 22:45:05,305 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Translated Query (en): 'canteen timings ke bare mein aapko kuch patha hai'
+2025-09-18 22:45:07,368 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] RAG Response (en): 'I'm sorry, I don't have information on that topic. Please ask another student-related question.'
+2025-09-18 22:45:08,348 - INFO - [Session: f5c5977c-1ab0-4c57-a516-b6db036a617e] Final Response (hi-en): 'Hinglish: Mujhe maf karna, mere paas us topic pe information nahi hai.  Please koi aur student-related question poocho.'
+2025-09-18 22:47:27,945 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Lang 'hi-en' - Query: 'namaste bhai'
+2025-09-18 22:47:29,291 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Translated Query (en): 'namaste bhai'
+2025-09-18 22:47:30,169 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] RAG Response (en): 'Namaste!  How can I help you with your college-related questions today?'
+2025-09-18 22:47:32,183 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Final Response (hi-en): 'Hinglish: Namaste!  Kaise help kar sakta hoon aapke college-related questions mein aaj?'
+2025-09-18 22:47:40,663 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Lang 'hi-en' - Query: 'aap kya kya madad kar sakte ho?'
+2025-09-18 22:47:42,146 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Translated Query (en): 'Aap kya kya madad kar sakte ho?'
+2025-09-18 22:47:45,189 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] RAG Response (en): 'Namaste!  I can help you with questions about college events, like the cultural festival ('Utsav') held in the third week of January and the technical festival ('Innovate') in March.  I can also tell you about the fee payment deadline (within the first 15 days of the semester start), and the availability of a doctor on campus (in the main administrative building, from 10 am to 4 pm on weekdays).  Is there anything specific you'd like to know?'
+2025-09-18 22:47:47,169 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Final Response (hi-en): 'Hinglish: Namaste! Mai aapko college ke events ke baare mein questions mein help kar sakta hu, jaise ki cultural festival ('Utsav') jo January ke teesre week mein hota hai aur technical festival ('Innovate') March mein. Mai aapko fee payment deadline (semester start ke pehle 15 din mein) aur campus mein doctor ki availability (main administrative building mein, subah 10 baje se sham 4 baje tak weekdays mein) ke baare mein bhi bata sakta hu. Kya aap kuch specific jaanna chahte hain?'
+2025-09-18 23:02:43,435 - INFO - Use pytorch device_name: cpu
+2025-09-18 23:02:43,435 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 23:02:52,400 - INFO - Loading faiss with AVX512 support.
+2025-09-18 23:02:52,401 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 23:02:52,401 - INFO - Loading faiss with AVX2 support.
+2025-09-18 23:02:52,426 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 23:03:03,067 - INFO - Use pytorch device_name: cpu
+2025-09-18 23:03:03,067 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 23:03:11,775 - INFO - Loading faiss with AVX512 support.
+2025-09-18 23:03:11,776 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 23:03:11,776 - INFO - Loading faiss with AVX2 support.
+2025-09-18 23:03:11,798 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 23:05:37,826 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Lang 'hi-en' - Query: 'canteen ka timings kya hai?'
+2025-09-18 23:05:38,774 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Translated Query (en): 'canteen ka timings kya hai?'
+2025-09-18 23:05:39,975 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] RAG Response (en): 'Hello! I'm Campus Companion, your friendly student assistant chatbot.  I can help you with questions about admissions, fee payments, campus facilities (like canteen timings!), and study tips.  What can I help you with today?'
+2025-09-18 23:05:41,657 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Final Response (hi-en): 'Hinglish: Hello! Mai Campus Companion hu, tumhara friendly student assistant chatbot.  Main tumhe admissions, fee payments, campus facilities (jaise canteen timings!), aur study tips ke sawaalon mein madad kar sakta hu.  Aaj tumhe kis baat mein madad kar sakta hu?'
+2025-09-18 23:05:55,735 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Lang 'hi-en' - Query: 'study tips do '
+2025-09-18 23:05:56,519 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Translated Query (en): 'Study tips do'
+2025-09-18 23:05:59,120 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] RAG Response (en): 'I'm sorry, I don't have information on that topic. Please ask another student-related question.'
+2025-09-18 23:06:00,505 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Final Response (hi-en): 'Hinglish: Mujhe maf karna, mere paas us topic pe information nahi hai.  Please koi aur student-related question poocho.'
+2025-09-18 23:13:29,267 - INFO - Use pytorch device_name: cpu
+2025-09-18 23:13:29,267 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 23:13:38,537 - INFO - Loading faiss with AVX512 support.
+2025-09-18 23:13:38,537 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 23:13:38,537 - INFO - Loading faiss with AVX2 support.
+2025-09-18 23:13:38,559 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 23:13:49,800 - INFO - Use pytorch device_name: cpu
+2025-09-18 23:13:49,802 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 23:13:58,841 - INFO - Loading faiss with AVX512 support.
+2025-09-18 23:13:58,841 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 23:13:58,841 - INFO - Loading faiss with AVX2 support.
+2025-09-18 23:13:58,864 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 23:14:41,702 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Lang 'hi-en' - Query: 'canteen ka timings kya hai?'
+2025-09-18 23:14:42,886 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Translated Query (en): 'canteen ka timings kya hai?'
+2025-09-18 23:14:43,710 - INFO - Generated queries: ['What are the opening and closing hours of the canteen?', 'What time does the canteen open and close?', 'When is the canteen open for service?']
+2025-09-18 23:14:45,337 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] RAG Response (en): 'Hello! I'm Campus Companion, your friendly student assistant chatbot.  I can help you with information about canteen timings, transportation, the academic calendar, lost and found services, and college festivals.  What can I help you with today?'
+2025-09-18 23:14:46,260 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Final Response (hi-en): 'Hello! Mai Campus Companion hu, tumhara friendly student assistant chatbot.  Main tumhe canteen timings, transport, academic calendar, lost and found services, aur college festivals ki information mein help kar sakta hu.  Aaj tumhe kya help chahiye?'
+2025-09-18 23:17:04,455 - INFO - Use pytorch device_name: cpu
+2025-09-18 23:17:04,455 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 23:17:13,616 - INFO - Loading faiss with AVX512 support.
+2025-09-18 23:17:13,616 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 23:17:13,616 - INFO - Loading faiss with AVX2 support.
+2025-09-18 23:17:13,641 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 23:17:25,477 - INFO - Use pytorch device_name: cpu
+2025-09-18 23:17:25,478 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-18 23:17:35,199 - INFO - Loading faiss with AVX512 support.
+2025-09-18 23:17:35,200 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-18 23:17:35,200 - INFO - Loading faiss with AVX2 support.
+2025-09-18 23:17:35,222 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-18 23:17:41,606 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Lang 'hi-en' - Query: 'canteen ka timings kya hai?'
+2025-09-18 23:17:42,554 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Translated Query (en): 'canteen ka timings kya hai?'
+2025-09-18 23:17:45,041 - INFO - Generated queries: ['What are the opening and closing hours of the canteen?', 'What time does the canteen open and close?', 'When is the canteen open for service?', "Can you provide the canteen's operating hours?", "What are the canteen's hours of operation?"]
+2025-09-18 23:17:46,349 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] RAG Response (en): 'Hi there! I'm Campus Companion, your friendly student assistant chatbot.  I can help you with information about canteen timings, transportation, lost and found, medical facilities, academic calendars, and college festivals.  What can I help you with today?'
+2025-09-18 23:17:47,272 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Final Response (hi-en): 'Hi! Mai Campus Companion hu, tumhara friendly student assistant chatbot.  Main canteen timings, transport, lost and found, medical facilities, academic calendar, aur college festivals ke baare mein information de sakta hu.  Aaj tumhe kya help chahiye?'
+2025-09-18 23:18:36,323 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Lang 'hi-en' - Query: 'main canteen timings please'
+2025-09-18 23:18:37,817 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Translated Query (en): 'Main canteen timings please'
+2025-09-18 23:18:40,607 - INFO - Generated queries: ['\u0915\u0948\u0902\u091f\u0940\u0928 \u0915\u092c \u0916\u0941\u0932\u0924\u0940 \u0939\u0948 \u0914\u0930 \u0915\u092c \u092c\u0902\u0926 \u0939\u094b\u0924\u0940 \u0939\u0948?', '\u0915\u0948\u0902\u091f\u0940\u0928 \u0915\u0947 \u0916\u0941\u0932\u0928\u0947 \u0914\u0930 \u092c\u0902\u0926 \u0939\u094b\u0928\u0947 \u0915\u093e \u0938\u092e\u092f \u0915\u094d\u092f\u093e \u0939\u0948?', '\u0915\u0948\u0902\u091f\u0940\u0928 \u0915\u0947 \u0938\u0902\u091a\u093e\u0932\u0928 \u0915\u0947 \u0918\u0902\u091f\u0947 \u0915\u094d\u092f\u093e \u0939\u0948\u0902?', '\u0915\u0948\u0902\u091f\u0940\u0928 \u0915\u093f\u0938 \u0938\u092e\u092f \u0924\u0915 \u0916\u0941\u0932\u0940 \u0930\u0939\u0924\u0940 \u0939\u0948?', '\u092e\u0941\u091d\u0947 \u0915\u0948\u0902\u091f\u0940\u0928 \u0915\u0947 \u0938\u092e\u092f \u0915\u0940 \u091c\u093e\u0928\u0915\u093e\u0930\u0940 \u091a\u093e\u0939\u093f\u090f\u0964']
+2025-09-18 23:18:41,490 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] RAG Response (en): 'I'm sorry, I don't have information on that topic.'
+2025-09-18 23:18:42,462 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Final Response (hi-en): 'maf karo, mere paas us topic pe information nahi hai.'
+2025-09-18 23:19:53,565 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Lang 'hi-en' - Query: 'transport ke bare mein batao kuch'
+2025-09-18 23:19:54,137 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Translated Query (en): 'Transport ke bare mein batao kuch'
+2025-09-18 23:19:56,503 - INFO - Generated queries: ['Transport ke prakar aur unke laabh aur haani kya hain?', 'Transport ke bhavishya mein kya badlav hone wale hain?', 'Bharat mein transport ki sthiti ka vishleshan karo.', 'Alag alag transport ke madhyam ki tulna karo, jaise rail, sadak aur hawaai.', 'Kya transport ke koi nayi technology aa rahi hain?']
+2025-09-18 23:19:56,959 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 2.431513401s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 2
+}
+].
+2025-09-18 23:19:59,328 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 60.022635ms. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+}
+].
+2025-09-18 23:20:04,901 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] RAG Response (en): 'Haan, college shehar bhar ke pramukh maargon ko cover karte hue bus sevayein pradan karta hai. Bus anusuchi aur maarg ka naksha college ki website aur parivahan karyalay ke notice board par uplabdh hain.  (Yes, the college provides bus services covering major routes throughout the city. The bus schedule and route map are available on the college website and at the transportation office notice board.)'
+2025-09-18 23:20:05,176 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 54.213738698s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 54
+}
+].
+2025-09-18 23:20:07,454 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 51.935149136s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 51
+}
+].
+2025-09-18 23:20:11,719 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 47.669201567s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 47
+}
+].
+2025-09-18 23:20:20,515 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Final Response (hi-en): 'Haan, college pura city ke main-main roads pe bus service deta hai. Bus ka timetable aur route map college ki website aur transport office ke notice board pe mil jaayega.'
+2025-09-18 23:31:39,164 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Lang 'hi-en' - Query: 'Canteen ka samay kya hai? '
+2025-09-18 23:31:40,090 - INFO - [Session: 279a86cd-d426-40b9-818e-c78ec3e56d6e] Translated Query (en): 'Canteen ka samay kya hai?'
+2025-09-18 23:31:40,516 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 18.884709218s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 18
+}
+].
+2025-09-18 23:31:42,832 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 16.561246919s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 16
+}
+].
+2025-09-18 23:31:47,116 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 12.280930745s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 12
+}
+].
+2025-09-18 23:31:55,388 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 4.000980257s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 4
+}
+].
+2025-09-18 23:32:11,664 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 47.729646995s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 47
+}
+].
+2025-09-19 08:59:45,718 - INFO - Use pytorch device_name: cpu
+2025-09-19 08:59:45,718 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-19 08:59:59,638 - INFO - Loading faiss with AVX512 support.
+2025-09-19 08:59:59,640 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-19 08:59:59,640 - INFO - Loading faiss with AVX2 support.
+2025-09-19 09:00:00,016 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-19 09:02:31,019 - INFO - Use pytorch device_name: cpu
+2025-09-19 09:02:31,019 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-19 09:02:41,712 - INFO - Loading faiss with AVX512 support.
+2025-09-19 09:02:41,712 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-19 09:02:41,714 - INFO - Loading faiss with AVX2 support.
+2025-09-19 09:02:41,737 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-19 09:02:55,324 - INFO - Use pytorch device_name: cpu
+2025-09-19 09:02:55,324 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-19 09:03:05,146 - INFO - Loading faiss with AVX512 support.
+2025-09-19 09:03:05,146 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-19 09:03:05,147 - INFO - Loading faiss with AVX2 support.
+2025-09-19 09:03:05,171 - INFO - Successfully loaded faiss with AVX2 support.

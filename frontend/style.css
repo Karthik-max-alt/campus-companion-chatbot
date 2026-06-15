@@ -1,0 +1,386 @@
+/* General Body and Fonts */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #172b4d;
+    color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 24px;
+}
+.navbar .logo-circle {
+    background-color: #fff;
+    color: #172b4d;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    margin-right: 10px;
+}
+.navbar .nav-links a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+    display: inline-flex;
+    align-items: center;
+}
+.navbar .nav-links a i {
+    margin-left: 5px;
+}
+.navbar .nav-icons {
+    display: flex;
+    align-items: center;
+}
+.navbar .nav-icons i {
+    margin: 0 10px;
+    cursor: pointer;
+}
+.navbar .login-btn, .navbar .signup-btn {
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 10px;
+}
+.navbar .login-btn {
+    background-color: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+}
+.navbar .signup-btn {
+    background-color: #fff;
+    color: #172b4d;
+}
+
+/* Main Content and Hero Section */
+.main-content {
+    padding: 50px 100px;
+}
+.hero-section {
+    padding: 80px 0;
+    text-align: center;
+}
+.hero-text h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+    color: #212529;
+}
+.hero-text p {
+    font-size: 18px;
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto 30px;
+}
+.hero-buttons .apply-btn, .hero-buttons .learn-btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+.hero-buttons .apply-btn {
+    background-color: #172b4d;
+    color: #fff;
+}
+.hero-buttons .learn-btn {
+    background-color: transparent;
+    border: 1px solid #ccc;
+    color: #555;
+    margin-left: 15px;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 350px;
+    height: 100%;
+    background-color: #fff;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.2);
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+    z-index: 1001;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+.sidebar.open {
+    transform: translateX(0);
+}
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+.sidebar-title {
+    font-size: 20px;
+    font-weight: bold;
+}
+.close-btn {
+    cursor: pointer;
+}
+.sidebar-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+.login-form input {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.login-dashboard-btn {
+    width: 95%;
+    padding: 12px;
+    background-color: #172b4d;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.login-message {
+    margin-top: 15px;
+    text-align: center;
+}
+.demo-creds {
+    font-size: 14px;
+    color: #777;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Logged In Panel */
+.quick-access-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.quick-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #172b4d;
+    font-weight: bold;
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+    transition: transform 0.2s;
+}
+.quick-link:hover {
+    transform: translateY(-5px);
+}
+.quick-link i {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.accordion-item {
+    margin-bottom: 10px;
+}
+.accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.accordion-content {
+    display: none;
+    flex-direction: column;
+    padding: 10px;
+    background-color: #fff;
+    border-left: 2px solid #172b4d;
+}
+.accordion-content a {
+    text-decoration: none;
+    color: #172b4d;
+    padding: 5px 0;
+}
+
+.logout-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: auto;
+}
+
+/* Dashboard Content */
+#dynamic-content {
+    padding: 20px;
+}
+.back-btn {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    display: inline-flex;
+    align-items: center;
+}
+.back-btn i {
+    margin-right: 10px;
+}
+#dynamic-content-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #172b4d;
+}
+.data-cards-container {
+    display: grid;
+    gap: 20px;
+}
+.data-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    border-left: 5px solid transparent;
+}
+.data-card.timetable { border-left-color: #4CAF50; }
+.data-card.fees { border-left-color: #2196F3; }
+.data-card.assignments { border-left-color: #ff9800; }
+
+.card-details h4 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+.card-details p {
+    margin: 5px 0 0;
+    color: #777;
+    font-size: 14px;
+}
+.card-icon {
+    font-size: 24px;
+    color: #aaa;
+}
+
+/* Chatbot Pop-up */
+.chatbot-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999;
+}
+.floating-chatbot-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #172b4d;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+.chatbot-window {
+    display: none;
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    width: 350px;
+    height: 500px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    background-color: #fff;
+}
+iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Admissions Page Specific Styles */
+.admissions-section {
+    padding: 50px;
+    text-align: center;
+}
+.admissions-section .section-header h1 {
+    font-size: 48px;
+    color: #172b4d;
+    margin-bottom: 50px;
+}
+.admissions-links-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.admissions-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 150px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #172b4d;
+    font-weight: bold;
+    font-size: 18px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.admissions-link:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+.admissions-link i {
+    font-size: 40px;
+    margin-bottom: 15px;
+}

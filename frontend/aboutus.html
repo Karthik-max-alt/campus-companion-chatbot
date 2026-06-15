@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Stellarford University</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        /* General Main Content Styling */
+        body {
+            font-family: 'Arial', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .main-content {
+            padding: 2rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Hero Section */
+        .about-hero {
+            text-align: center;
+            padding: 4rem 2rem;
+            background-color: #003366;
+            color: #fff;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+        }
+
+        .about-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .about-hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Mission & History Sections - Flexbox Layout */
+        .mission-history {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .section-box {
+            background-color: #fff;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .section-box h2 {
+            color: #003366;
+            font-size: 2.2rem;
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+
+        /* Leadership Section - CSS Grid Layout */
+        .leadership-section {
+            margin-bottom: 3rem;
+        }
+        
+        .leadership-section h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #003366;
+            margin-bottom: 2rem;
+        }
+
+        .leadership-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            justify-content: center;
+        }
+
+        .leader-card {
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            padding: 1.5rem;
+        }
+
+        .leader-card img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+            border: 4px solid #007bff;
+        }
+
+        .leader-card h3 {
+            color: #004080;
+            margin-bottom: 0.25rem;
+        }
+        
+        .leader-card p {
+            font-style: italic;
+            color: #666;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-circle">SU</span>
+            Stellarford University
+        </div>
+        <nav class="nav-links">
+            <a href="/" class="nav-item">Home</a>
+            <a href="/academics.html" class="nav-item">Academics</a>
+            <a href="/admissions.html" class="nav-item">Admissions</a>
+            <a href="/campuslife.html" class="nav-item">Campus Life</a>
+            <a href="/aboutus.html" class="nav-item">About</a>
+            <a href="contactus.html" class="nav-item">Contact Us</a>
+        </nav>
+        <div class="nav-icons">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-bell"></i>
+            <a href="#" class="login-btn" id="login-toggle">Login</a>
+            <a href="#" class="signup-btn">Sign Up</a>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="about-hero">
+            <h1>About Stellarford University</h1>
+            <p>Committed to innovation, excellence, and a legacy of intellectual curiosity.</p>
+        </section>
+
+        <section class="mission-history">
+            <div class="section-box">
+                <h2>Our Mission</h2>
+                <p>To foster a vibrant academic community that prepares students to lead with integrity, innovate with purpose, and contribute to a better world. We are dedicated to groundbreaking research and creating an inclusive environment where every member of our community can thrive.</p>
+            </div>
+            <div class="section-box">
+                <h2>Our History</h2>
+                <p>Founded in 1895 by visionary philanthropist Elias Stellarford, Stellarford University began as a small college dedicated to the arts and sciences. Over the decades, it has grown into a world-renowned institution, expanding its reach to include cutting-edge research facilities and a diverse array of professional schools, while remaining true to its founding principles.</p>
+            </div>
+        </section>
+
+        <section class="leadership-section">
+            <h2>University Leadership</h2>
+            <div class="leadership-grid">
+                <div class="leader-card">
+                    <img src="./images/image1.jpg" alt="Dr. Evelyn Reed">
+                    <h3>Dr. Evelyn Reed</h3>
+                    <p>President</p>
+                </div>
+                <div class="leader-card">
+                    <img src="./images/image2.jpg" alt="Dr. Marcus Thorne">
+                    <h3>Dr. Marcus Thorne</h3>
+                    <p>Provost & Vice President for Academic Affairs</p>
+                </div>
+                <div class="leader-card">
+                    <img src="./images/image3.jpg" alt="Ms. Clara Jones">
+                    <h3>Ms. Clara Jones</h3>
+                    <p>Vice President for Student Life</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header" id="sidebar-header">
+            <div class="sidebar-title" id="sidebar-title">Student Login</div>
+            <i class="fa-solid fa-xmark close-btn"></i>
+        </div>
+        <div id="sidebar-content" class="sidebar-content"></div>
+    </aside>
+    <div class="chatbot-container">
+        <button id="chatbot-button" class="floating-chatbot-btn">
+            <i class="fa-solid fa-comment-dots"></i>
+        </button>
+        <div id="chatbot-window" class="chatbot-window">
+            <iframe src="http://localhost:8501"></iframe>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

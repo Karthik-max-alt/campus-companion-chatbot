@@ -1,0 +1,1191 @@
+2025-09-19 09:11:51,054 - INFO - Use pytorch device_name: cpu
+2025-09-19 09:11:51,054 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-19 09:35:27,968 - INFO - Use pytorch device_name: cpu
+2025-09-19 09:35:27,970 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-19 09:36:19,138 - INFO - Use pytorch device_name: cpu
+2025-09-19 09:36:19,138 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-19 09:38:57,662 - INFO - Use pytorch device_name: cpu
+2025-09-19 09:38:57,662 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-19 09:41:07,443 - INFO - Use pytorch device_name: cpu
+2025-09-19 09:41:07,443 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-19 09:41:27,966 - INFO - Loading faiss with AVX512 support.
+2025-09-19 09:41:27,969 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-19 09:41:27,969 - INFO - Loading faiss with AVX2 support.
+2025-09-19 09:41:27,983 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-19 09:42:57,695 - INFO - [Session: 675fe46a-af55-4102-8f1f-c5739eeab4c3] Lang 'en' - Query: 'hello bro'
+2025-09-19 09:42:57,696 - INFO - [Session: 675fe46a-af55-4102-8f1f-c5739eeab4c3] Translated Query (en): 'hello bro'
+2025-09-19 09:42:59,877 - INFO - Generated queries: ["What's up?", "Hey man, how's it going?", 'Greetings.', 'Hello there.', 'Hi.']
+2025-09-19 09:43:01,086 - INFO - [Session: 675fe46a-af55-4102-8f1f-c5739eeab4c3] RAG Response (en): 'Hello there!  I'm Campus Companion, your friendly student assistant chatbot. I can help you with information about grievance redressal, college festivals, transportation, IT support, and anti-ragging policies.  What can I help you with today?'
+2025-09-19 09:43:01,087 - INFO - [Session: 675fe46a-af55-4102-8f1f-c5739eeab4c3] Final Response (en): 'Hello there!  I'm Campus Companion, your friendly student assistant chatbot. I can help you with information about grievance redressal, college festivals, transportation, IT support, and anti-ragging policies.  What can I help you with today?'
+2025-09-19 09:43:16,617 - INFO - [Session: 675fe46a-af55-4102-8f1f-c5739eeab4c3] Lang 'hi-en' - Query: 'aap kya kya kar sakte ho?'
+2025-09-19 09:43:18,075 - INFO - [Session: 675fe46a-af55-4102-8f1f-c5739eeab4c3] Translated Query (en): 'Aap kya kar kar sakte ho?'
+2025-09-19 09:43:19,947 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 38.873738332s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 38
+}
+].
+2025-09-19 09:43:22,293 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 36.55699908s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 36
+}
+].
+2025-09-19 09:43:26,709 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 32.180384124s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 32
+}
+].
+2025-09-19 09:43:35,011 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 23.815040086s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 23
+}
+].
+2025-09-19 09:43:51,338 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 7.523771185s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 7
+}
+].
+2025-09-19 09:45:32,503 - INFO - [Session: 675fe46a-af55-4102-8f1f-c5739eeab4c3] Lang 'hi-en' - Query: 'aap kya kya kar sakte ho?'
+2025-09-19 09:45:33,471 - INFO - [Session: 675fe46a-af55-4102-8f1f-c5739eeab4c3] Translated Query (en): 'Aap kya kar kar sakte ho?'
+2025-09-19 09:45:34,053 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 24.755416746s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 24
+}
+].
+2025-09-19 09:45:36,419 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 22.477575613s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 22
+}
+].
+2025-09-19 09:45:40,715 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 18.092733567s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 18
+}
+].
+2025-09-19 09:45:49,139 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 9.770741161s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 9
+}
+].
+2025-09-19 09:46:05,604 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 53.37966171s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 53
+}
+].
+2025-09-19 09:51:38,796 - INFO - [Session: 675fe46a-af55-4102-8f1f-c5739eeab4c3] Lang 'hi-en' - Query: 'aap kya kya kar sakte ho?'
+2025-09-19 09:51:39,524 - INFO - [Session: 675fe46a-af55-4102-8f1f-c5739eeab4c3] Translated Query (en): 'Aap kya kar kar sakte ho?'
+2025-09-19 09:51:41,628 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 17.190266786s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 17
+}
+].
+2025-09-19 09:51:43,899 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 14.909688582s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 14
+}
+].
+2025-09-19 09:51:48,923 - INFO - Generated queries: ['\u0906\u092a\u0915\u0940 \u0915\u094d\u0937\u092e\u0924\u093e\u090f\u0901 \u0915\u094d\u092f\u093e \u0939\u0948\u0902?', '\u0906\u092a \u0915\u094d\u092f\u093e \u0915\u093e\u0930\u094d\u092f \u0915\u0930 \u0938\u0915\u0924\u0947 \u0939\u0948\u0902?', '\u0906\u092a\u0915\u0947 \u0926\u094d\u0935\u093e\u0930\u093e \u092a\u094d\u0930\u0926\u093e\u0928 \u0915\u0940 \u091c\u093e\u0928\u0947 \u0935\u093e\u0932\u0940 \u0938\u0947\u0935\u093e\u090f\u0901 \u0915\u094d\u092f\u093e \u0939\u0948\u0902?', '\u0906\u092a \u0915\u093f\u0938 \u092a\u094d\u0930\u0915\u093e\u0930 \u0915\u0940 \u0938\u0939\u093e\u092f\u0924\u093e \u092a\u094d\u0930\u0926\u093e\u0928 \u0915\u0930 \u0938\u0915\u0924\u0947 \u0939\u0948\u0902?', '\u0906\u092a\u0915\u0940 \u0915\u093e\u0930\u094d\u092f\u0936\u0940\u0932\u0924\u093e \u0915\u094d\u092f\u093e \u0939\u0948?']
+2025-09-19 09:51:49,445 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 9.399836047s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 9
+}
+].
+2025-09-19 09:51:51,819 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 7.027078957s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 7
+}
+].
+2025-09-19 09:51:56,157 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 2.665223486s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 2
+}
+].
+2025-09-19 09:52:05,102 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 54.317622241s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 54
+}
+].
+2025-09-19 09:52:21,473 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 50
+Please retry in 37.385006639s. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 37
+}
+].
+2025-09-19 10:19:51,316 - INFO - Use pytorch device_name: cpu
+2025-09-19 10:19:51,316 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-19 10:20:05,349 - INFO - Loading faiss with AVX512 support.
+2025-09-19 10:20:05,349 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2025-09-19 10:20:05,349 - INFO - Loading faiss with AVX2 support.
+2025-09-19 10:20:05,370 - INFO - Successfully loaded faiss with AVX2 support.
+2025-09-19 15:03:16,887 - INFO - [Session: 3a242a5d-036e-4cb8-b7fe-ade611913f54] Lang 'en' - Query: 'hi'
+2025-09-19 15:03:16,899 - INFO - [Session: 3a242a5d-036e-4cb8-b7fe-ade611913f54] Translated Query (en): 'hi'
+2025-09-19 15:03:20,512 - INFO - Generated queries: ["What's up?", 'Hello there.', 'Greetings.', 'How can I help you?', 'Is there anything I can assist with?']
+2025-09-19 15:03:22,351 - INFO - [Session: 3a242a5d-036e-4cb8-b7fe-ade611913f54] RAG Response (en): 'Hi there!  I'm Campus Companion, your friendly student assistant chatbot. I can help you with questions about grievance redressal, college festivals, counseling services, and canteen facilities.  Just ask me anything!'
+2025-09-19 15:03:22,354 - INFO - [Session: 3a242a5d-036e-4cb8-b7fe-ade611913f54] Final Response (en): 'Hi there!  I'm Campus Companion, your friendly student assistant chatbot. I can help you with questions about grievance redressal, college festivals, counseling services, and canteen facilities.  Just ask me anything!'
+2025-09-19 15:03:53,081 - INFO - [Session: 3a242a5d-036e-4cb8-b7fe-ade611913f54] Lang 'or-en' - Query: 'fee deyara shesha tarikh khana'
+2025-09-19 15:03:56,130 - INFO - [Session: 3a242a5d-036e-4cb8-b7fe-ade611913f54] Translated Query (en): 'Fee Deyalara Sresha Tarikh Kanaikh Kanaikh Kanaikh Kana'
+2025-09-19 15:03:59,904 - INFO - Generated queries: ['\u092e\u0932\u093e \u092b\u0940 \u0926\u0947\u092f\u0932\u093e\u0930\u093e \u0936\u094d\u0930\u0947\u0936 \u0936\u094d\u0930\u0947\u0923\u0940\u091a\u0940 \u0924\u093e\u0930\u0940\u0916 \u0915\u0933\u0935\u093e.', '\u092b\u0940 \u0926\u0947\u092f\u0932\u093e\u0930\u093e\u091a\u0940 \u0905\u0902\u0924\u093f\u092e \u0924\u093e\u0930\u0940\u0916 \u0915\u094b\u0923\u0924\u0940 \u0906\u0939\u0947?', '\u092b\u0940 \u0926\u0947\u092f\u0932\u093e\u0930\u093e\u091a\u0940 \u0936\u0947\u0935\u091f\u091a\u0940 \u0924\u093e\u0930\u0940\u0916 \u0915\u093e\u092f \u0906\u0939\u0947?', '\u092b\u0940 \u0926\u0947\u092f\u0932\u093e\u0930\u093e\u091a\u0940 \u092e\u0941\u0926\u0924 \u0915\u0927\u0940 \u0938\u0902\u092a\u0924\u0947?', '\u092b\u0940 \u0926\u0947\u092f\u0932\u093e\u0930\u093e\u091a\u0940 \u092a\u0947\u092e\u0947\u0902\u091f\u091a\u0940 \u0936\u0947\u0935\u091f\u091a\u0940 \u0924\u093e\u0930\u0940\u0916 \u0915\u093e\u092f \u0906\u0939\u0947?']
+2025-09-19 15:04:02,949 - INFO - [Session: 3a242a5d-036e-4cb8-b7fe-ade611913f54] RAG Response (en): 'The semester fee must be paid within the first 15 days of the semester's start.  Late payment will incur a fine.'
+2025-09-19 15:04:04,391 - INFO - [Session: 3a242a5d-036e-4cb8-b7fe-ade611913f54] Final Response (or-en): 'Semester fee 15 dine semester suru hunthiba pare 15 dina bhitar deiba pare\u0964 Deri huele jarim\u0101na lagiba\u0964'
+2026-06-14 11:57:06,270 - INFO - Use pytorch device_name: cpu
+2026-06-14 11:57:06,272 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-14 11:57:11,121 - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2026-06-14 11:57:33,464 - INFO - Loading faiss with AVX512 support.
+2026-06-14 11:57:33,465 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-14 11:57:33,466 - INFO - Loading faiss with AVX2 support.
+2026-06-14 11:57:34,002 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-14 11:59:27,940 - INFO - Use pytorch device_name: cpu
+2026-06-14 11:59:27,941 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-14 11:59:35,562 - INFO - Loading faiss with AVX512 support.
+2026-06-14 11:59:35,562 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-14 11:59:35,562 - INFO - Loading faiss with AVX2 support.
+2026-06-14 11:59:35,583 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-14 12:04:14,211 - INFO - Use pytorch device_name: cpu
+2026-06-14 12:04:14,212 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-14 12:04:24,556 - INFO - Loading faiss with AVX512 support.
+2026-06-14 12:04:24,556 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-14 12:04:24,557 - INFO - Loading faiss with AVX2 support.
+2026-06-14 12:04:24,660 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-14 12:04:34,741 - INFO - [Session: 476b10cf-06d6-4296-888a-c4aa7a91e3ab] Lang 'en' - Query: 'hi '
+2026-06-14 12:04:34,741 - INFO - [Session: 476b10cf-06d6-4296-888a-c4aa7a91e3ab] Translated Query (en): 'hi'
+2026-06-14 12:04:35,152 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:04:37,255 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:04:41,370 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:04:49,467 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:05:05,583 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:08:07,869 - INFO - [Session: 476b10cf-06d6-4296-888a-c4aa7a91e3ab] Lang 'en' - Query: 'hi'
+2026-06-14 12:08:07,869 - INFO - [Session: 476b10cf-06d6-4296-888a-c4aa7a91e3ab] Translated Query (en): 'hi'
+2026-06-14 12:08:08,253 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:08:10,365 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:08:14,471 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:08:22,577 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:08:38,675 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:09:57,439 - INFO - Use pytorch device_name: cpu
+2026-06-14 12:09:57,439 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-14 12:10:05,996 - INFO - Loading faiss with AVX512 support.
+2026-06-14 12:10:05,998 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-14 12:10:05,998 - INFO - Loading faiss with AVX2 support.
+2026-06-14 12:10:06,032 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-14 12:10:58,841 - INFO - [Session: 3b6dd646-7952-4c24-a8bd-f7c1f4a7533e] Lang 'en' - Query: 'hi'
+2026-06-14 12:10:58,841 - INFO - [Session: 3b6dd646-7952-4c24-a8bd-f7c1f4a7533e] Translated Query (en): 'hi'
+2026-06-14 12:10:59,015 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:11:01,126 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:11:05,228 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:11:13,325 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:11:29,442 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:15:08,106 - INFO - [Session: 3b6dd646-7952-4c24-a8bd-f7c1f4a7533e] Lang 'en' - Query: 'hi'
+2026-06-14 12:15:08,106 - INFO - [Session: 3b6dd646-7952-4c24-a8bd-f7c1f4a7533e] Translated Query (en): 'hi'
+2026-06-14 12:15:08,466 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:15:10,583 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:15:14,687 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:15:22,782 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:15:38,897 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:17:56,404 - INFO - Use pytorch device_name: cpu
+2026-06-14 12:17:56,405 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-14 12:18:06,093 - INFO - Loading faiss with AVX512 support.
+2026-06-14 12:18:06,095 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-14 12:18:06,096 - INFO - Loading faiss with AVX2 support.
+2026-06-14 12:18:06,144 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-14 12:18:12,919 - INFO - [Session: d3b4bf8e-5591-4b8e-8594-7d4344befdfe] Lang 'en' - Query: 'hi'
+2026-06-14 12:18:12,919 - INFO - [Session: d3b4bf8e-5591-4b8e-8594-7d4344befdfe] Translated Query (en): 'hi'
+2026-06-14 12:21:50,407 - INFO - Use pytorch device_name: cpu
+2026-06-14 12:21:50,408 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-14 12:22:02,299 - INFO - Loading faiss with AVX512 support.
+2026-06-14 12:22:02,300 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-14 12:22:02,300 - INFO - Loading faiss with AVX2 support.
+2026-06-14 12:22:02,349 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-14 12:22:39,559 - INFO - [Session: e3ebd4e1-0cd4-45b0-b6ea-69d44fcd0e11] Lang 'en' - Query: 'hi'
+2026-06-14 12:22:39,559 - INFO - [Session: e3ebd4e1-0cd4-45b0-b6ea-69d44fcd0e11] Translated Query (en): 'hi'
+2026-06-14 12:22:39,753 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:22:41,861 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:22:45,981 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:22:54,096 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:23:10,206 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods..
+2026-06-14 12:25:39,748 - INFO - Use pytorch device_name: cpu
+2026-06-14 12:25:39,748 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-14 12:25:48,120 - INFO - Loading faiss with AVX512 support.
+2026-06-14 12:25:48,121 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-14 12:25:48,121 - INFO - Loading faiss with AVX2 support.
+2026-06-14 12:25:48,157 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-14 12:26:23,614 - INFO - Use pytorch device_name: cpu
+2026-06-14 12:26:23,614 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-14 12:26:32,956 - INFO - Loading faiss with AVX512 support.
+2026-06-14 12:26:32,956 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-14 12:26:32,957 - INFO - Loading faiss with AVX2 support.
+2026-06-14 12:26:32,986 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-14 12:27:50,997 - INFO - [Session: 50ab5f16-3758-4222-94f5-bbe1cc00784f] Lang 'en' - Query: 'hi'
+2026-06-14 12:27:50,998 - INFO - [Session: 50ab5f16-3758-4222-94f5-bbe1cc00784f] Translated Query (en): 'hi'
+2026-06-14 12:27:51,234 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+Please retry in 13.324053017s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 13
+}
+].
+2026-06-14 12:27:53,385 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+Please retry in 11.18283056s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 11
+}
+].
+2026-06-14 12:27:57,504 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 7.051520372s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 7
+}
+].
+2026-06-14 12:28:05,635 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 58.919549633s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 58
+}
+].
+2026-06-14 12:28:21,832 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+Please retry in 42.736810831s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 42
+}
+].
+2026-06-14 12:31:28,109 - INFO - Use pytorch device_name: cpu
+2026-06-14 12:31:28,110 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-14 12:31:35,370 - INFO - Loading faiss with AVX512 support.
+2026-06-14 12:31:35,371 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-14 12:31:35,371 - INFO - Loading faiss with AVX2 support.
+2026-06-14 12:31:35,391 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-14 12:31:58,148 - INFO - [Session: 50ab5f16-3758-4222-94f5-bbe1cc00784f] Lang 'en' - Query: 'hi'
+2026-06-14 12:31:58,149 - INFO - [Session: 50ab5f16-3758-4222-94f5-bbe1cc00784f] Translated Query (en): 'hi'
+2026-06-14 12:31:58,394 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 6.165395104s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 6
+}
+].
+2026-06-14 12:32:00,531 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+Please retry in 4.037874352s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 4
+}
+].
+2026-06-14 12:32:04,679 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 8.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 59.877934418s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 59
+}
+].
+2026-06-14 12:32:12,810 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 16.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 51.750011043s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 51
+}
+].
+2026-06-14 12:32:28,977 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 32.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash
+Please retry in 35.616698112s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, retry_delay {
+  seconds: 35
+}
+].
+2026-06-15 10:10:15,800 - INFO - Use pytorch device_name: cpu
+2026-06-15 10:10:15,801 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-15 10:10:29,549 - INFO - Loading faiss with AVX512 support.
+2026-06-15 10:10:29,550 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-15 10:10:29,550 - INFO - Loading faiss with AVX2 support.
+2026-06-15 10:10:29,616 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-15 10:10:47,893 - INFO - Use pytorch device_name: cpu
+2026-06-15 10:10:47,895 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-15 10:11:00,770 - INFO - Loading faiss with AVX512 support.
+2026-06-15 10:11:00,772 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-15 10:11:00,772 - INFO - Loading faiss with AVX2 support.
+2026-06-15 10:11:00,806 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-15 10:12:08,622 - INFO - [Session: 2215c94d-8e00-4540-ae98-bc162267d080] Lang 'en' - Query: 'hi'
+2026-06-15 10:12:08,623 - INFO - [Session: 2215c94d-8e00-4540-ae98-bc162267d080] Translated Query (en): 'hi'
+2026-06-15 10:12:28,215 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-15 10:12:44,891 - INFO - Generated queries: ['Here are five different versions of the original question "hi" to retrieve relevant documents from a vector database:', "What's the most common greeting used in text data?", 'How do people typically start their messages or emails?', 'Can you show me examples of informal salutations?', 'What are some popular ways to initiate a conversation online?', 'Find documents that contain casual hellos or greetings.', 'These alternative questions aim to capture different aspects and nuances of the original question, allowing for more diverse and relevant document retrieval from the vector database.']
+2026-06-15 10:14:55,723 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-15 10:15:10,264 - INFO - [Session: 2215c94d-8e00-4540-ae98-bc162267d080] RAG Response (en): 'Hello! I'm Campus Companion, your friendly and empathetic student assistant chatbot. How can I help you today? Do you have any questions or concerns about campus life, academics, or personal matters? Please feel free to share, and I'll do my best to provide helpful guidance and support.'
+2026-06-15 10:15:10,264 - INFO - [Session: 2215c94d-8e00-4540-ae98-bc162267d080] Final Response (en): 'Hello! I'm Campus Companion, your friendly and empathetic student assistant chatbot. How can I help you today? Do you have any questions or concerns about campus life, academics, or personal matters? Please feel free to share, and I'll do my best to provide helpful guidance and support.'
+2026-06-15 10:15:58,193 - INFO - Use pytorch device_name: cpu
+2026-06-15 10:15:58,194 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-15 10:16:11,369 - INFO - Loading faiss with AVX512 support.
+2026-06-15 10:16:11,370 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-15 10:16:11,370 - INFO - Loading faiss with AVX2 support.
+2026-06-15 10:16:11,410 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-15 10:16:27,219 - INFO - Use pytorch device_name: cpu
+2026-06-15 10:16:27,219 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-15 10:16:42,505 - INFO - Loading faiss with AVX512 support.
+2026-06-15 10:16:42,505 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-15 10:16:42,506 - INFO - Loading faiss with AVX2 support.
+2026-06-15 10:16:42,523 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-15 10:16:55,637 - INFO - Use pytorch device_name: cpu
+2026-06-15 10:16:55,638 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-15 10:17:28,442 - INFO - Use pytorch device_name: cpu
+2026-06-15 10:17:28,442 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-15 10:17:45,210 - INFO - Loading faiss with AVX512 support.
+2026-06-15 10:17:45,211 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-15 10:17:45,211 - INFO - Loading faiss with AVX2 support.
+2026-06-15 10:17:45,232 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-15 10:20:10,648 - INFO - Use pytorch device_name: cpu
+2026-06-15 10:20:10,649 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-15 10:20:24,122 - INFO - Loading faiss with AVX512 support.
+2026-06-15 10:20:24,123 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-15 10:20:24,123 - INFO - Loading faiss with AVX2 support.
+2026-06-15 10:20:24,145 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-15 10:20:37,289 - INFO - Use pytorch device_name: cpu
+2026-06-15 10:20:37,289 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-15 10:20:52,523 - INFO - Loading faiss with AVX512 support.
+2026-06-15 10:20:52,523 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-15 10:20:52,523 - INFO - Loading faiss with AVX2 support.
+2026-06-15 10:20:52,540 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-15 10:21:22,277 - INFO - Use pytorch device_name: cpu
+2026-06-15 10:21:22,277 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-06-15 10:21:40,823 - INFO - Loading faiss with AVX512 support.
+2026-06-15 10:21:40,823 - INFO - Could not load library with AVX512 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx512'")
+2026-06-15 10:21:40,823 - INFO - Loading faiss with AVX2 support.
+2026-06-15 10:21:40,841 - INFO - Successfully loaded faiss with AVX2 support.
+2026-06-15 10:21:50,912 - INFO - [Session: 5f21006e-7132-4e35-8cb0-792ae0e1ef09] Lang 'en' - Query: 'hi'
+2026-06-15 10:21:50,912 - INFO - [Session: 5f21006e-7132-4e35-8cb0-792ae0e1ef09] Translated Query (en): 'hi'
+2026-06-15 10:22:06,259 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-15 10:22:23,887 - INFO - Generated queries: ['Here are five different versions of the original question "hi" to retrieve relevant documents from a vector database:', "What's the most common greeting used in text data?", 'How do I find introductory messages or hellos in my dataset?', 'Can you show me examples of informal salutations or casual greetings?', 'What kind of phrases or sentences typically start with a friendly hello?', 'Find documents that contain initial greetings, such as "hello" or "hi".', 'These alternative questions aim to capture different aspects and nuances of the original question, allowing for more diverse and relevant search results.']
+2026-06-15 10:24:30,562 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-15 10:24:51,054 - INFO - [Session: 5f21006e-7132-4e35-8cb0-792ae0e1ef09] RAG Response (en): 'Hello there! I'm Campus Companion, your friendly and empathetic student assistant chatbot. It's great to have you here! How can I help you today? Do you have any questions about campus life, academics, or anything else? Feel free to ask me anything, and I'll do my best to assist you.'
+2026-06-15 10:24:51,054 - INFO - [Session: 5f21006e-7132-4e35-8cb0-792ae0e1ef09] Final Response (en): 'Hello there! I'm Campus Companion, your friendly and empathetic student assistant chatbot. It's great to have you here! How can I help you today? Do you have any questions about campus life, academics, or anything else? Feel free to ask me anything, and I'll do my best to assist you.'
+2026-06-15 10:55:40,768 - INFO - [Session: fe5c1190-405b-4ad9-a23a-a49cf6be1751] Lang 'en' - Query: 'hi'
+2026-06-15 10:55:40,769 - INFO - [Session: fe5c1190-405b-4ad9-a23a-a49cf6be1751] Translated Query (en): 'hi'
+2026-06-15 10:56:02,906 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-15 10:56:20,093 - INFO - Generated queries: ['Here are five different versions of the original question "hi" to retrieve relevant documents from a vector database:', "What's the most common greeting used in communication?", 'How do people typically start their conversations?', 'Can you provide examples of informal salutations?', 'What are some popular ways to initiate a conversation?', 'Are there any notable cultural differences in greetings?', 'These alternative questions can help overcome limitations of distance-based similarity search by providing different perspectives on the original question, which may lead to more relevant and diverse results.']
+2026-06-15 10:58:28,365 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-15 10:58:52,815 - INFO - [Session: fe5c1190-405b-4ad9-a23a-a49cf6be1751] RAG Response (en): 'Namaste! I'm Campus Companion, your friendly and empathetic student assistant chatbot. It's great to have you here!
+
+I noticed that we've had a few conversations already, but don't worry, I'll summarize our previous chats for us.
+
+We haven't had any specific conversations yet, so let's start fresh! What's on your mind? Do you have any questions or concerns about campus life, academics, or anything else?
+
+Feel free to share, and I'll do my best to help you out.'
+2026-06-15 10:58:52,815 - INFO - [Session: fe5c1190-405b-4ad9-a23a-a49cf6be1751] Final Response (en): 'Namaste! I'm Campus Companion, your friendly and empathetic student assistant chatbot. It's great to have you here!
+
+I noticed that we've had a few conversations already, but don't worry, I'll summarize our previous chats for us.
+
+We haven't had any specific conversations yet, so let's start fresh! What's on your mind? Do you have any questions or concerns about campus life, academics, or anything else?
+
+Feel free to share, and I'll do my best to help you out.'
+2026-06-15 11:00:40,317 - INFO - [Session: fe5c1190-405b-4ad9-a23a-a49cf6be1751] Lang 'en' - Query: 'how can i get admission ?'
+2026-06-15 11:00:40,317 - INFO - [Session: fe5c1190-405b-4ad9-a23a-a49cf6be1751] Translated Query (en): 'how can i get admission ?'
+2026-06-15 11:00:49,459 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-15 11:00:52,180 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-15 11:01:02,628 - INFO - Generated queries: ['Here are five different versions of the original question:', 'How can I gain admission?', 'What steps do I need to take to be accepted?', 'Can you provide guidance on the process of getting in?', 'How do I increase my chances of being admitted?', 'What are the key factors that determine whether someone gets accepted?']
+2026-06-15 11:03:15,268 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-15 11:04:28,216 - INFO - [Session: fe5c1190-405b-4ad9-a23a-a49cf6be1751] RAG Response (en): 'Namaste!
+
+I'm happy to help you with that! Getting admitted to college can be a bit overwhelming, but don't worry, I've got your back!
+
+To answer your question, the process of getting admitted to our campus is quite straightforward. You can start by filling out the application form on our website, which is available from May 1st to June 30th.
+
+Once you submit your application, our admissions team will review it and get in touch with you if they need any additional information or clarification.
+
+In addition to the application form, we also require a copy of your academic transcripts and a letter of recommendation from a teacher or mentor. Don't worry if this sounds like a lot - our team is here to guide you through every step of the way!
+
+If you have any questions or concerns about the admission process, feel free to reach out to me anytime. I'm always here to help.
+
+By the way, did you know that we also offer counseling services for students who need support with their mental health and well-being? Our campus counselor, Ms. Priya, is always available to chat and provide guidance on how to manage stress and anxiety.
+
+So, what do you say? Are you ready to take the next step towards becoming a part of our campus community?
+
+Let me know if there's anything else I can help you with!'
+2026-06-15 11:04:28,216 - INFO - [Session: fe5c1190-405b-4ad9-a23a-a49cf6be1751] Final Response (en): 'Namaste!
+
+I'm happy to help you with that! Getting admitted to college can be a bit overwhelming, but don't worry, I've got your back!
+
+To answer your question, the process of getting admitted to our campus is quite straightforward. You can start by filling out the application form on our website, which is available from May 1st to June 30th.
+
+Once you submit your application, our admissions team will review it and get in touch with you if they need any additional information or clarification.
+
+In addition to the application form, we also require a copy of your academic transcripts and a letter of recommendation from a teacher or mentor. Don't worry if this sounds like a lot - our team is here to guide you through every step of the way!
+
+If you have any questions or concerns about the admission process, feel free to reach out to me anytime. I'm always here to help.
+
+By the way, did you know that we also offer counseling services for students who need support with their mental health and well-being? Our campus counselor, Ms. Priya, is always available to chat and provide guidance on how to manage stress and anxiety.
+
+So, what do you say? Are you ready to take the next step towards becoming a part of our campus community?
+
+Let me know if there's anything else I can help you with!'
+2026-06-15 11:04:29,870 - INFO - [Session: fe5c1190-405b-4ad9-a23a-a49cf6be1751] Lang 'en' - Query: 'How do I apply for admission?'
+2026-06-15 11:04:29,871 - INFO - [Session: fe5c1190-405b-4ad9-a23a-a49cf6be1751] Translated Query (en): 'How do I apply for admission?'
+2026-06-15 11:04:48,485 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-15 11:04:51,893 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-15 11:05:20,651 - INFO - Generated queries: ['Here are five different versions of the original question:', 'How can I get accepted into a program?', "What's the process for applying to a school or university?", 'Can you walk me through the steps to enroll in a course?', 'How do I submit my application and what are the requirements?', 'What are the key factors to consider when applying for admission?', 'These alternative questions aim to capture different aspects of the original question, such as the desired outcome (getting accepted), the process involved (applying), the context (school or university), and the specific steps required (submitting an application). By generating these variations, we can increase the chances of retrieving relevant documents from a vector database that may not have matched the exact original query.']
+2026-06-15 11:07:43,296 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-15 11:08:58,644 - INFO - [Session: fe5c1190-405b-4ad9-a23a-a49cf6be1751] RAG Response (en): 'Namaste! I'm happy to help you with that! Getting admitted to college can be a bit overwhelming, but don't worry, I've got your back!
+
+To answer your question, the process of getting admitted to our campus is quite straightforward. You can start by filling out the application form on our website, which is available from May 1st to June 30th.
+
+Once you submit your application, our admissions team will review it and get in touch with you if they need any additional information or clarification.
+
+In addition to the application form, we also require a copy of your academic transcripts and a letter of recommendation from a teacher or mentor. Don't worry if this sounds like a lot - our team is here to guide you through every step of the way!
+
+If you have any questions or concerns about the admission process, feel free to reach out to me anytime. I'm always here to help.
+
+By the way, did you know that we also offer counseling services for students who need support with their mental health and well-being? Our campus counselor, Ms. Priya, is always available to chat and provide guidance on how to manage stress and anxiety.
+
+So, what do you say? Are you ready to take the next step towards becoming a part of our campus community?
+
+Let me know if there's anything else I can help you with!'
+2026-06-15 11:08:58,644 - INFO - [Session: fe5c1190-405b-4ad9-a23a-a49cf6be1751] Final Response (en): 'Namaste! I'm happy to help you with that! Getting admitted to college can be a bit overwhelming, but don't worry, I've got your back!
+
+To answer your question, the process of getting admitted to our campus is quite straightforward. You can start by filling out the application form on our website, which is available from May 1st to June 30th.
+
+Once you submit your application, our admissions team will review it and get in touch with you if they need any additional information or clarification.
+
+In addition to the application form, we also require a copy of your academic transcripts and a letter of recommendation from a teacher or mentor. Don't worry if this sounds like a lot - our team is here to guide you through every step of the way!
+
+If you have any questions or concerns about the admission process, feel free to reach out to me anytime. I'm always here to help.
+
+By the way, did you know that we also offer counseling services for students who need support with their mental health and well-being? Our campus counselor, Ms. Priya, is always available to chat and provide guidance on how to manage stress and anxiety.
+
+So, what do you say? Are you ready to take the next step towards becoming a part of our campus community?
+
+Let me know if there's anything else I can help you with!'
+2026-06-15 11:09:00,326 - INFO - [Session: 0fdf0e2a-8e86-4997-916a-54a844494b08] Lang 'en' - Query: 'How do I apply for admission?'
+2026-06-15 11:09:00,326 - INFO - [Session: 0fdf0e2a-8e86-4997-916a-54a844494b08] Translated Query (en): 'How do I apply for admission?'
+2026-06-15 11:09:01,320 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-06-15 11:09:28,189 - INFO - Generated queries: ['Here are five different versions of the original question:', 'How can I get accepted into a program?', "What's the process for applying to a school?", 'Can you walk me through the steps to enroll in a course?', 'How do I submit my application and what are the requirements?', 'What are the necessary steps to gain entry into an educational institution?', 'These alternative questions aim to capture different aspects of the original question, such as the desired outcome (acceptance), the process involved (applying), the specific context (school or course), and the required actions (submitting an application). By generating these variations, we can increase the chances of retrieving relevant documents from a vector database that may not have matched the original question due to differences in wording or perspective.']
